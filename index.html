@@ -209,6 +209,67 @@ table.duz th{background:#eaf0f5}
 @media (max-width:1100px){#rehber{position:fixed;right:0;top:46px;bottom:0;z-index:50;box-shadow:-10px 0 30px rgba(20,33,61,.15)}.mYardim{width:270px}}
 @media (max-width:760px){.mGovde{flex-direction:column;overflow:auto}.mYardim{width:auto;border-left:0;border-top:1px solid var(--cizgi2)}.secici{grid-template-columns:1fr}.dListe{height:180px}.acilir.genis{columns:1}#ciktiAgac{display:none}#menu>button{padding:0 8px}.marka span{display:none}}
 @media print{#ust,#sekmeler,#rehber,#durum,.arac,#ciktiAgac,.tKopya,.blokBas .dg{display:none!important}body,#govde,#panolar,.pano,#ciktiGovde,#ciktiIc{display:block!important;overflow:visible!important;height:auto!important}body{background:#fff}.pano:not(#pCikti){display:none!important}.blok{break-inside:avoid-page}}
+/* istatistik fakültesi */
+#menu>button.sekA{background:#22335a;color:#fff;box-shadow:inset 0 -3px 0 #7fd0d8}
+#menu>button[data-fak]{margin-left:6px;border-left:1px solid #33487a}
+#pFak{overflow:auto;background:var(--kagit)}
+.soluk{color:var(--soluk);font-size:12.5px}
+.fkUst{display:flex;align-items:center;gap:12px;padding:12px 16px 4px;flex-wrap:wrap}
+.fkBaslik h2{font-size:20px}.fkBaslik span{color:var(--ikincil);font-size:13px}
+.fkYedek{margin-left:auto;display:flex;gap:6px}
+.fkDonemler{display:flex;gap:14px;padding:6px 16px;flex-wrap:wrap}
+.fkGrup small{display:block;color:var(--soluk);font-size:11.5px;margin:0 2px 2px}
+.fkGrup>div{display:flex;gap:4px}
+.fkD{border:1px solid var(--cizgi);background:var(--yuzey);border-radius:8px;padding:6px 12px;display:flex;flex-direction:column;align-items:center;line-height:1.2;min-width:78px}
+.fkD span{font-size:11.5px;color:var(--soluk)}
+.fkD:hover{border-color:var(--vurgu)}
+.fkD.aktif{background:var(--vurgu);border-color:var(--vurgu);color:#fff}.fkD.aktif span{color:#d3eef0}
+.fkSinif{padding:2px 16px 8px;color:var(--ikincil);font-size:13px;max-width:980px}
+.fkDersler{display:flex;gap:4px;padding:0 16px;flex-wrap:wrap;border-bottom:1px solid var(--cizgi)}
+.fkS{border:1px solid var(--cizgi);border-bottom:0;background:#e9eef4;border-radius:7px 7px 0 0;padding:7px 12px;font-size:13px;color:var(--ikincil);max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fkS:hover{background:#fff}
+.fkS.aktif{background:var(--yuzey);color:var(--murekkep);font-weight:600;margin-bottom:-1px;padding-bottom:8px}
+.fkS.ekle{background:none;border-style:dashed;color:var(--vurgu2)}
+.fkDersBas{display:flex;gap:12px;align-items:flex-start;padding:12px 16px 6px;background:var(--yuzey);flex-wrap:wrap}
+.fkDersBas>div:first-child{flex:1;min-width:240px}
+.fkDersBas h3{font-size:18px}.fkDersBas p{margin:3px 0 0;color:var(--ikincil)}
+.fkDersDg{display:flex;gap:6px}
+.fkBolum{display:flex;gap:2px;padding:6px 16px 0;background:var(--yuzey);border-bottom:1px solid var(--cizgi2)}
+.fkBolum button{border:0;border-bottom:3px solid transparent;background:none;padding:8px 14px;font-weight:550;color:var(--ikincil)}
+.fkBolum button.aktif{border-bottom-color:var(--vurgu);color:var(--vurgu2)}
+.fkBolum .rozet{background:var(--vurguAcik);color:var(--vurgu2);border-radius:9px;font-size:11px;padding:1px 7px;margin-left:6px}
+.fkGovde{background:var(--yuzey);flex:1;min-height:300px;padding-bottom:30px}
+.fkKonular{padding:12px 16px;display:grid;gap:14px;max-width:980px}
+.fkKonu{border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+.fkKonu header{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#f3f6f9;border-bottom:1px solid var(--cizgi2);flex-wrap:wrap}
+.fkKonu h4{font-size:15px}
+.fkKDg{margin-left:auto;display:flex;gap:4px}
+.fkDosya{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--cizgi2)}
+.fkTur{color:#fff;font-size:10.5px;font-weight:700;border-radius:5px;padding:6px 7px;min-width:46px;text-align:center}
+.fkDAd{flex:1;min-width:0}.fkDAd b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}.fkDAd small{color:var(--soluk)}
+.fkDrop{margin:10px 12px;border:2px dashed var(--cizgi);border-radius:9px;padding:16px;text-align:center;color:var(--ikincil);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.fkDrop:hover,.fkDrop:focus,.fkDrop.ustte{border-color:var(--vurgu);background:var(--vurguAcik)}
+.fkDrop b{color:var(--vurgu2)}.fkDrop span{font-size:12.5px}
+.fkSorular{padding:10px 16px;display:grid;gap:10px;max-width:980px}
+.fkSoru{border:1px solid var(--cizgi);border-radius:9px;padding:10px 12px}
+.fkSBas{display:flex;gap:8px;align-items:flex-start}.fkSMetin{flex:1;white-space:pre-wrap}
+.fkSec{list-style:none;margin:8px 0 2px;padding:0;display:grid;gap:3px}
+.fkSec li{display:flex;gap:8px;padding:4px 8px;border-radius:6px}.fkSec li span{font-weight:700;color:var(--soluk);width:14px}
+.fkSec li.dogru{background:#e3f4e8;color:#14532d}.fkSec li.dogru span{color:#14532d}
+.fkSoru details{margin-top:6px}.fkSoru summary{cursor:pointer;color:var(--vurgu2);font-size:13px}
+.fkAcik{background:var(--not);border:1px solid var(--notKenar);border-radius:7px;padding:8px 10px;margin-top:6px;white-space:pre-wrap}
+.fkSecForm .satir,.satir{display:flex;gap:8px;align-items:center;margin-top:6px}
+.fkOrnek{background:#f3f6f9;border:1px solid var(--cizgi2);border-radius:7px;padding:8px 10px;font-size:12.5px;white-space:pre-wrap}
+.fkNot{display:block;width:calc(100% - 32px);max-width:980px;margin:12px 16px;min-height:50vh;padding:12px;border:1px solid var(--cizgi);border-radius:9px;font-size:14.5px;line-height:1.55;resize:vertical}
+.modal.fkTam{width:min(1200px,100%);height:calc(100vh - 28px)}
+.fkOnizle{flex:1;width:100%;border:0;min-height:0}
+.fkTSoru{font-size:16px;font-weight:600;margin:6px 0 12px}
+.fkSecDg{display:flex;gap:10px;width:100%;text-align:left;border:1px solid var(--cizgi);background:var(--yuzey);border-radius:8px;padding:9px 12px;margin-bottom:6px}
+.fkSecDg:hover:not(:disabled){border-color:var(--vurgu);background:var(--vurguAcik)}
+.fkSecDg span{font-weight:700;color:var(--soluk)}
+.fkSecDg.dogru{background:#e3f4e8;border-color:#2e9e57}.fkSecDg.yanlis{background:#fde8e6;border-color:#d4574a}
+.fkSecDg:disabled{cursor:default;color:inherit}
+@media(max-width:700px){.fkYedek{margin-left:0}.fkD{min-width:64px;padding:5px 8px}}
 
 </style>
 </head>
@@ -229,6 +290,7 @@ table.duz th{background:#eaf0f5}
       <div id="izgara" tabindex="0" aria-label="Veri tablosu"></div>
     </section>
     <section class="pano" data-p="deg"><div id="degTablo"></div></section>
+    <section class="pano" data-p="fak" id="pFak"></section>
     <section class="pano" data-p="cikti" id="pCikti">
       <div class="arac"><button class="dg ana" onclick="wordAktar()">Word olarak indir</button><button class="dg" onclick="print()">Yazdır / PDF</button><span class="ayrac"></span><label><input type="checkbox" id="yorumDg" checked> “Nasıl okunur?” notlarını göster</label><span class="ayrac"></span><button class="dg tehlike" onclick="if(App.cikti.length)onayla('Tüm çıktılar silinsin mi? Veri etkilenmez.','Çıktıyı temizle',()=>{App.cikti=[];degisti();ciktiCiz();durumCiz();})">Çıktıyı temizle</button></div>
       <div id="ciktiGovde"><nav id="ciktiAgac" aria-label="Çıktı içindekiler"></nav><div id="ciktiIc"></div></div>
@@ -993,6 +1055,7 @@ function ifadeDerle(metin) {
 const Depo = { db: null,
   ac() { return new Promise((res) => { try { const q = indexedDB.open('istatistik_atolyesi', 1); q.onupgradeneeded = () => q.result.createObjectStore('oturum'); q.onsuccess = () => { Depo.db = q.result; res(true); }; q.onerror = () => res(false); } catch (e) { res(false); } }); },
   yaz(k, v) { return new Promise(res => { if (!Depo.db) return res(false); try { const t = Depo.db.transaction('oturum', 'readwrite'); t.objectStore('oturum').put(v, k); t.oncomplete = () => res(true); t.onerror = () => res(false); } catch (e) { res(false); } }); },
+  sil(k) { return new Promise(res => { if (!Depo.db) return res(false); try { const t = Depo.db.transaction('oturum', 'readwrite'); t.objectStore('oturum').delete(k); t.oncomplete = () => res(true); t.onerror = () => res(false); } catch (e) { res(false); } }); },
   oku(k) { return new Promise(res => { if (!Depo.db) return res(null); try { const q = Depo.db.transaction('oturum').objectStore('oturum').get(k); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); } catch (e) { res(null); } }); }
 };
 let _otoZ = null;
@@ -1114,7 +1177,7 @@ function olcIkon(v) { const o = OLC[v.olcum] || OLC.scale; return `<svg class="o
 const MENU = [];
 function menuKur() {
   const nav = $('#menu'); nav.innerHTML = '';
-  MENU.forEach(m => nav.append(el('button', { onclick: e => menuAc(m, e.currentTarget, true), onmouseenter: e => { if ($('.acilir') && !e.currentTarget.classList.contains('acik')) menuAc(m, e.currentTarget, false); } }, m.ad)));
+  MENU.forEach(m => nav.append(el('button', { 'data-fak': m.dogrudan ? '1' : null, onclick: e => { if (m.dogrudan) { menuKapat(); m.is(); } else menuAc(m, e.currentTarget, true); }, onmouseenter: e => { if (!m.dogrudan && $('.acilir') && !e.currentTarget.classList.contains('acik')) menuAc(m, e.currentTarget, false); } }, m.ad)));
   document.addEventListener('mousedown', e => { if (!e.target.closest('.acilir') && !e.target.closest('#menu')) menuKapat(); if (!e.target.closest('.baglam')) $$('.baglam').forEach(b => b.remove()); });
 }
 function menuKapat() { $$('.acilir').forEach(a => a.remove()); $$('#menu>button').forEach(b => b.classList.remove('acik')); }
@@ -1126,7 +1189,7 @@ function menuAc(m, dugme, tik) {
   document.body.append(kutu); const r = dugme.getBoundingClientRect(); kutu.style.top = r.bottom + 'px'; kutu.style.left = Math.max(4, Math.min(r.left, innerWidth - kutu.offsetWidth - 6)) + 'px';
 }
 // ---------- sekmeler ----------
-function sekmeGit(ad) { App.sekme = ad; $$('.pano').forEach(p => p.classList.toggle('aktif', p.dataset.p === ad)); $$('#sekmeler .sek').forEach(b => b.classList.toggle('aktif', b.dataset.p === ad)); if (ad === 'veri') izgaraCiz(true); if (ad === 'deg') degCiz(); rehberCiz(); }
+function sekmeGit(ad) { App.sekme = ad; $$('#menu>button[data-fak]').forEach(b => b.classList.toggle('sekA', ad === 'fak')); if (ad === 'fak' && typeof fakCiz === 'function') setTimeout(fakCiz, 0); $$('.pano').forEach(p => p.classList.toggle('aktif', p.dataset.p === ad)); $$('#sekmeler .sek').forEach(b => b.classList.toggle('aktif', b.dataset.p === ad)); if (ad === 'veri') izgaraCiz(true); if (ad === 'deg') degCiz(); rehberCiz(); }
 function hepsiniCiz() { Iz.sat = 0; Iz.kol = 0; izgaraCiz(true); degCiz(); ciktiCiz(); durumCiz(); rehberCiz(); }
 function durumCiz() {
   const d = $('#durumIc'), n = App.ds.rows.length, m = App.ds.vars.length; d.innerHTML = '';
@@ -2017,6 +2080,7 @@ function rehberCiz() {
   const r = $('#rehber'); if (r.classList.contains('kapali')) return; const s = App.sekme, bos = !App.ds.vars.length; let h = '';
   if (s === 'veri') h = bos ? `<h3>Buradan başlayın</h3><p>Bu ekran veri tablonuzdur. Ortadaki seçeneklerden biriyle verinizi getirin.</p><h4>İpucu</h4><p>Programı tanımak için “Örnek veriyle dene”yi seçin; kurgusal bir yoğun bakım verisi yüklenir ve tüm analizleri deneyebilirsiniz.</p>` : `<h3>Veri görünümü</h3><p>Her <b>satır</b> bir vaka, her <b>sütun</b> bir değişkendir.</p><h4>Düzenleme</h4><ul><li>Hücreye tıklayıp yazmaya başlayın; <kbd>Enter</kbd> alta, <kbd>Tab</kbd> sağa geçer.</li><li>En alttaki “+” satırına yazarsanız yeni vaka eklenir.</li><li>Excel’den kopyaladığınız bloğu seçili hücreye <kbd>Ctrl</kbd>+<kbd>V</kbd> ile yapıştırın.</li><li>Sütun başlığına tıklayın: sıralama, hızlı özet, silme.</li><li>Satır numarasına tıklayın: satır ekleme/silme.</li></ul><h4>Sütun başlığındaki simgeler</h4><p>${olcIkon({ olcum: 'scale' })}Ölçek (sayı) &nbsp; ${olcIkon({ olcum: 'ordinal' })}Sıralı &nbsp; ${olcIkon({ olcum: 'nominal' })}Nominal</p><h4>Sırada ne var?</h4><p>Kodların anlamını girmek için “Değişkenler” sekmesine geçin, sonra bir analiz seçin.</p>`;
   else if (s === 'deg') h = `<h3>Değişken görünümü</h3><p>Burada her <b>satır</b> bir değişkeni tanımlar. Doğru tanım, doğru analiz demektir.</p><h4>En önemli üç sütun</h4><ul><li><b>Etiket:</b> Tablolarda görünecek açık ad (ör. “Laktat, 24. saat”).</li><li><b>Değer etiketleri:</b> Kodların anlamı. Cinsiyet 1/2 diye girildiyse “1 = Erkek, 2 = Kadın” yazın.</li><li><b>Ölçüm düzeyi:</b><br>${olcIkon({ olcum: 'nominal' })}<b>Nominal</b> — sırasız kategori (cinsiyet, tanı)<br>${olcIkon({ olcum: 'ordinal' })}<b>Sıralı</b> — sıralı kategori (evre, Likert)<br>${olcIkon({ olcum: 'scale' })}<b>Ölçek</b> — gerçek sayı (yaş, laktat)</li></ul><h4>Kayıp değer kodları</h4><p>Veride eksikler 99 ya da 999 gibi kodlarla girildiyse buraya yazın; analizlerde eksik sayılırlar. Boş hücreler zaten eksiktir.</p>`;
+  else if (s === 'fak') h = `<h3>İstatistik Fakültesi</h3><p>Yukarıdan <b>dönemi</b>, sonra <b>dersi</b> seçin. Her dersin üç bölümü var.</p><h4>Konular · PPT / PDF</h4><p>“+ Konu ekle” ile bir başlık açın; sunum ve PDF dosyalarını kutuya sürükleyin, seçin ya da kopyalayıp Ctrl+V ile yapıştırın. PDF’ler burada okunur; PPT dosyaları indirilerek açılır.</p><h4>Soru bankası</h4><p>Soruları tek tek ya da yapıştırarak toplu ekleyin, sonra “Test çöz” ile kendinizi sınayın.</p><h4>Not defteri</h4><p>Derse ait serbest notlarınız; yazdıkça kaydedilir.</p><h4>Verileriniz nerede?</h4><p>Her şey yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez. Tarayıcı verilerini silerseniz kaybolur; bu yüzden ara sıra <b>Yedekle</b> düğmesini kullanın.</p>`;
   else h = `<h3>Çıktı</h3><p>Çalıştırdığınız her analiz buraya eklenir; soldaki listeden aralarında gezinebilirsiniz.</p><h4>Okuma sırası</h4><ol><li>Önce tanımlayıcı tabloya bakın: grup büyüklükleri ve ortalamalar mantıklı mı?</li><li>Sonra test tablosundaki <b>p</b> değerine bakın. Koyu yazılan p değerleri 0,05’in altındadır.</li><li>Sarı <b>“Nasıl okunur?”</b> notu sonucu kendi sayılarınızla yorumlar ve makalede nasıl yazacağınızı önerir.</li></ol><h4>İpuçları</h4><ul><li>Altı noktalı sütun başlıklarının üzerine gelince açıklaması görünür.</li><li>“Tabloyu kopyala” ile tabloyu Word’e biçimiyle yapıştırın.</li><li>“Ayarları değiştir” aynı pencereyi son seçimlerinizle açar.</li></ul>`;
   r.innerHTML = h; r.append(el('h4', null, 'Yardım'), el('button', { class: 'dg', onclick: sihirbazAc }, 'Hangi testi kullanmalıyım?'), el('button', { class: 'dg', onclick: sozlukAc }, 'Sözlük'), el('button', { class: 'dg', onclick: hosgeldin }, 'Hızlı başlangıç'));
 }
@@ -2030,11 +2094,201 @@ async function baslat() {
   $('#yorumDg').addEventListener('change', e => { App.ayar.yorum = e.target.checked; ciktiCiz(); });
   addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); projeKaydet(); } });
   addEventListener('resize', () => izgaraCiz(true));
-  let geri = false; if (await Depo.ac()) { const p = await Depo.oku('son'); if (p && p.ds && p.ds.vars && p.ds.vars.length) { try { projeYukle(p); geri = true; } catch (e) { } } }
+  let geri = false; if (await Depo.ac()) { await fakYukle(); const p = await Depo.oku('son'); if (p && p.ds && p.ds.vars && p.ds.vars.length) { try { projeYukle(p); geri = true; } catch (e) { } } }
   $('#ondalikDg').textContent = 'Ondalık: ' + (App.ayar.virgul ? 'virgül (0,05)' : 'nokta (0.05)'); $('#etiketDg').checked = App.ayar.etiket; $('#yorumDg').checked = App.ayar.yorum;
-  sekmeGit('veri'); hepsiniCiz(); if (geri) tost('Kaldığınız yerden devam ediyorsunuz: ' + App.dosyaAdi); else if (!/[?&]sessiz/.test(location.search)) hosgeldin();
+  if (!Fak.d) Fak.d = fakTohum(); sekmeGit('veri'); hepsiniCiz(); if (geri) tost('Kaldığınız yerden devam ediyorsunuz: ' + App.dosyaAdi); else if (!/[?&]sessiz/.test(location.search)) hosgeldin();
 }
 document.addEventListener('DOMContentLoaded', baslat);
+
+/* ===== İSTATİSTİK FAKÜLTESİ: 8 dönem, ders sekmeleri; her derste konu (PPT/PDF), soru bankası, not defteri ===== */
+'use strict';
+const FAK_SINIF = [
+  ['1. Sınıf', 'Temel Matematik ve Giriş', 'Bu yıl tamamen istatistiğin altyapısını oluşturan analiz, cebir ve temel programlama mantığına ayrılır.'],
+  ['2. Sınıf', 'Olasılık Teorisi ve Dağılımlar', 'Teorik istatistiğin omurgası olan olasılık hesaplamaları ve rastgele değişkenler bu yıl işlenir.'],
+  ['3. Sınıf', 'Çıkarımsal İstatistik ve Modelleme', 'Elde edilen verilerden genelleme yapma, hipotez kurma ve ilişki modelleme dersleri yoğunlaşır.'],
+  ['4. Sınıf', 'İleri Analizler, Veri Bilimi ve Uygulama', 'Mezuniyet öncesi uzmanlaşma, güncel veri bilimi teknikleri ve bitirme projesi dönemidir.']];
+const FAK_SEED = [
+  ['Güz', [['Analiz I (Calculus I)', 'Limit, türev ve uygulamaları'], ['Lineer Cebir I', 'Matrisler, determinantlar, vektör uzayları'], ['İstatistiğe Giriş I', 'Betimsel istatistik, merkezi eğilim ve yayılım ölçüleri'], ['Algoritma ve Programlamaya Giriş', 'Temel kodlama mantığı (genellikle Python veya C)'], ['Veri Bilimi & Yapay Zeka', 'R ve Python ile Veri Görselleştirme, Derin Öğrenmeye Giriş, Doğal Dil İşleme']]],
+  ['Bahar', [['Analiz II (Calculus II)', 'İntegral, diziler ve seriler'], ['Lineer Cebir II', 'Özdeğerler, özvektörler, lineer dönüşümler'], ['İstatistiğe Giriş II', 'Temel olasılık kavramları ve dağılımlara giriş'], ['İstatistiksel Yazılımlar I', 'R veya SPSS temel kullanımı']]],
+  ['Güz', [['Olasılık Teorisi I', 'Koşullu olasılık, Bayes teoremi, kesikli rastgele değişkenler'], ['İleri Analiz (Çok Değişkenli Analiz)', 'Kısmi türevler, katlı integraller'], ['Örnekleme Yöntemleri I', 'Basit rastgele, tabakalı ve sistematik örnekleme'], ['Nümerik Analiz (Sayısal Yöntemler)', 'Kök bulma, interpolasyon, sayısal integral'], ['Matematiksel İstatistiğe Giriş', 'Moment çıkaran fonksiyonlar, dönüşümler']]],
+  ['Bahar', [['Olasılık Teorisi II', 'Sürekli rastgele değişkenler, bileşik ve marjinal dağılımlar'], ['Diferansiyel Denklemler', 'Birinci ve yüksek mertebeden denklemler'], ['Örnekleme Yöntemleri II', 'Küme örneklemesi, oran ve regresyon tahmin edicileri'], ['Veri Tabanı Yönetim Sistemleri', 'SQL temelleri ve ilişkisel veri tabanları'], ['Yöneylem Araştırması I', 'Doğrusal programlama ve simpleks yöntemi']]],
+  ['Güz', [['Matematiksel İstatistik I', 'Nokta tahmini, en çok olabilirlik (MLE) yöntemleri'], ['Regresyon Analizi I', 'Basit ve çoklu doğrusal regresyon, en küçük kareler yöntemi'], ['Parametrik Olmayan İstatistik', 'İşaret, Mann-Whitney U, Kruskal-Wallis testleri'], ['Stokastik Süreçler', 'Markov zincirleri, Poisson süreçleri'], ['Finans & Aktüerya (Seçmeli)', 'Hayat Sigortaları Matematiği, Finansal Matematik, Risk Teorisi, Aktüerya Matematiği']]],
+  ['Bahar', [['Matematiksel İstatistik II', 'Hipotez testleri, güven aralıkları, Neyman-Pearson teoremi'], ['Regresyon Analizi II', 'Varsayım bozulmaları, lojistik regresyon, model seçimi'], ['Deney Tasarımı (ANOVA)', 'Varyans analizi, blok tasarımları, faktöriyel deneyler'], ['Çok Değişkenli İstatistiksel Analiz I', 'Temel bileşenler analizi (PCA), faktör analizi'], ['Veri Bilimi & Yapay Zeka (Seçmeli)', 'R ve Python ile Veri Görselleştirme, Derin Öğrenmeye Giriş, Doğal Dil İşleme'], ['İstatistiksel Kalite Kontrol (Seçmeli)', '']]],
+  ['Güz', [['Zaman Serileri Analizi I', 'Trend, mevsimsellik, durağanlık, ARIMA modelleri'], ['Çok Değişkenli İstatistiksel Analiz II', 'Kümeleme (Clustering) ve diskriminant analizi'], ['Bayesci İstatistik (Bayesian Statistics)', 'Önsel/sonsal dağılımlar, MCMC yöntemleri'], ['Biyoistatistik (Seçmeli)', ''], ['Ekonometri (Seçmeli)', ''], ['Sağlık & Endüstri (Seçmeli)', 'Sağkalım Analizi (Survival Analysis), Klinik Araştırmalar, Altı Sigma (Six Sigma) ve Kalite Kontrol']]],
+  ['Bahar', [['Zaman Serileri Analizi II', 'Öngörü (forecasting) yöntemleri, ARCH/GARCH modelleri'], ['Veri Madenciliği ve Makine Öğrenmesi', 'Sınıflandırma, karar ağaçları, sinir ağları'], ['Simülasyon Teknikleri', 'Monte Carlo simülasyonları ve rastgele sayı üretimi'], ['Büyük Veri Analitiği (Seçmeli)', ''], ['Risk Analizi (Seçmeli)', '']]]];
+const Fak = { d: null, dn: 0, ders: null, bolum: 'konu', ara: '' };
+const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36).slice(-4);
+function yeniDers(ad, ozet) { return { id: uid(), ad, ozet: ozet || '', konular: [], sorular: [], not: '' }; }
+function fakTohum() { return { surum: 1, donemler: FAK_SEED.map((d, i) => ({ ad: (i + 1) + '. Dönem', mevsim: d[0], sinif: i >> 1, dersler: d[1].map(x => yeniDers(x[0], x[1])) })) }; }
+let _fakZ = null;
+function fakKaydet() { clearTimeout(_fakZ); _fakZ = setTimeout(() => Depo.yaz('fak:meta', Fak.d), 500); }
+async function fakYukle() { const p = await Depo.oku('fak:meta'); Fak.d = p && Array.isArray(p.donemler) && p.donemler.length ? p : fakTohum(); try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { } }
+const fakDers = () => { const D = Fak.d.donemler[Fak.dn]; return D.dersler.find(x => x.id === Fak.ders) || D.dersler[0] || null; };
+const boyutYaz = b => b < 1024 ? b + ' B' : b < 1048576 ? (b / 1024).toFixed(0) + ' KB' : (b / 1048576).toFixed(1).replace('.', ',') + ' MB';
+function adSor(baslik, ilk, tamam, uzun) {
+  const g = uzun ? el('textarea', { rows: 3, style: 'width:100%' }, ilk || '') : el('input', { type: 'text', value: ilk || '', style: 'width:100%', onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); $('.mAlt .ana', m.el).click(); } } });
+  const m = modalAc({ baslik, sinif: 'dar', govde: el('div', { class: 'icerik' }, g), dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Tamam', ana: true, is: () => { const v = g.value.trim(); if (!v) throw new Error('Boş bırakılamaz.'); tamam(v); } }] });
+}
+// ---------- ana çizim ----------
+function fakCiz() {
+  const k = $('#pFak'); if (!k || !Fak.d) return; const D = Fak.d.donemler[Fak.dn], ders = fakDers(); if (ders) Fak.ders = ders.id; k.innerHTML = '';
+  const sin = FAK_SINIF[D.sinif] || ['', '', ''];
+  const grup = []; for (let s = 0; s < 4; s++) { const ds = Fak.d.donemler.map((d, i) => [d, i]).filter(x => x[0].sinif === s); if (ds.length) grup.push(el('div', { class: 'fkGrup' }, el('small', null, FAK_SINIF[s][0]), el('div', null, ds.map(([d, i]) => el('button', { class: 'fkD' + (i === Fak.dn ? ' aktif' : ''), onclick: () => { Fak.dn = i; Fak.ders = null; Fak.ara = ''; fakCiz(); } }, el('b', null, d.ad.replace('. Dönem', '. Dönem')), el('span', null, d.mevsim)))))); }
+  k.append(el('div', { class: 'fkUst' }, el('div', { class: 'fkBaslik' }, el('h2', null, 'İstatistik Fakültesi'), el('span', null, 'Her ders için konu dosyaları (PPT/PDF), soru bankası ve not defteri')), el('div', { class: 'fkYedek' }, el('button', { class: 'dg', title: 'Tüm fakülte verisini tek dosyada indirir', onclick: fakYedekAl }, 'Yedekle'), el('button', { class: 'dg', title: 'Daha önce aldığınız yedeği geri yükler', onclick: fakYedekYukle }, 'Yedekten yükle'))),
+    el('div', { class: 'fkDonemler' }, grup), el('div', { class: 'fkSinif' }, el('b', null, sin[0] + ' · ' + sin[1] + ' · ' + D.ad + ' (' + D.mevsim + ')'), ' — ' + sin[2]));
+  const sek = el('div', { class: 'fkDersler' }, D.dersler.map(x => el('button', { class: 'fkS' + (ders && x.id === ders.id ? ' aktif' : ''), title: x.ozet, onclick: () => { Fak.ders = x.id; Fak.ara = ''; fakCiz(); } }, x.ad)), el('button', { class: 'fkS ekle', onclick: () => adSor('Yeni ders adı', '', v => { const d = yeniDers(v, ''); D.dersler.push(d); Fak.ders = d.id; fakKaydet(); fakCiz(); }) }, '+ Ders ekle'));
+  k.append(sek);
+  if (!ders) { k.append(el('div', { class: 'bosDurum' }, el('h2', null, 'Bu dönemde ders yok'), el('p', null, 'Yukarıdan “+ Ders ekle” ile ders ekleyebilirsiniz.'))); return; }
+  k.append(el('div', { class: 'fkDersBas' }, el('div', null, el('h3', null, ders.ad), el('p', null, ders.ozet || 'Ders içeriği özeti eklemek için “Düzenle”ye basın.')), el('div', { class: 'fkDersDg' },
+    el('button', { class: 'dg', onclick: () => dersDuzenle(D, ders) }, 'Düzenle'),
+    el('button', { class: 'dg tehlike', onclick: () => onayla('“' + ders.ad + '” dersi; konuları, dosyaları, soruları ve notlarıyla birlikte silinsin mi? Bu işlem geri alınamaz.', 'Dersi sil', async () => { for (const kn of ders.konular) for (const f of kn.dosyalar || []) await Depo.sil('fak:f:' + f.id); D.dersler.splice(D.dersler.indexOf(ders), 1); Fak.ders = null; fakKaydet(); fakCiz(); }) }, 'Sil'))));
+  const bol = [['konu', 'Konular · PPT / PDF', ders.konular.reduce((n, x) => n + (x.dosyalar || []).length, 0)], ['soru', 'Soru bankası', ders.sorular.length], ['not', 'Not defteri', ders.not ? '●' : 0]];
+  k.append(el('div', { class: 'fkBolum' }, bol.map(b => el('button', { class: Fak.bolum === b[0] ? 'aktif' : '', onclick: () => { Fak.bolum = b[0]; fakCiz(); } }, b[1], b[2] ? el('span', { class: 'rozet' }, b[2]) : null))));
+  const g = el('div', { class: 'fkGovde' }); k.append(g);
+  if (Fak.bolum === 'konu') konuCiz(g, ders); else if (Fak.bolum === 'soru') soruCiz(g, ders); else notCiz(g, ders);
+  if (typeof rehberCiz === 'function') rehberCiz();
+}
+function dersDuzenle(D, ders) {
+  const a = el('input', { type: 'text', value: ders.ad, style: 'width:100%' }), o = el('textarea', { rows: 3, style: 'width:100%' }, ders.ozet);
+  modalAc({ baslik: 'Dersi düzenle', sinif: 'dar', govde: el('div', { class: 'icerik' }, el('label', null, 'Ders adı', a), el('label', { style: 'display:block;margin-top:10px' }, 'İçerik özeti', o)), dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Kaydet', ana: true, is: () => { if (!a.value.trim()) throw new Error('Ders adı boş olamaz.'); ders.ad = a.value.trim(); ders.ozet = o.value.trim(); fakKaydet(); fakCiz(); } }] });
+}
+// ---------- KONULAR: PPT / PDF ----------
+const DOSYA_TUR = { pdf: 'application/pdf', ppt: 'application/vnd.ms-powerpoint', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', pps: 'application/vnd.ms-powerpoint', ppsx: 'application/vnd.openxmlformats-officedocument.presentationml.slideshow', doc: 'application/msword', docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', xls: 'application/vnd.ms-excel', xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', txt: 'text/plain' };
+const uzanti = ad => (String(ad).split('.').pop() || '').toLowerCase();
+const dosyaSimge = ad => { const u = uzanti(ad); return /^pdf$/.test(u) ? ['PDF', '#c0392b'] : /^pp/.test(u) ? ['PPT', '#d35400'] : /^docx?$/.test(u) ? ['DOC', '#2a5db0'] : /^xlsx?$/.test(u) ? ['XLS', '#1e8449'] : /^(png|jpe?g|gif|webp)$/.test(u) ? ['RESİM', '#7d3c98'] : [u.slice(0, 4).toUpperCase() || 'DOSYA', '#5d6d7e']; };
+function konuCiz(g, ders) {
+  g.append(el('div', { class: 'arac' }, el('button', { class: 'dg ana', onclick: () => adSor('Konu adı (ör. Hafta 1 – Limit)', '', v => { ders.konular.push({ id: uid(), ad: v, dosyalar: [] }); fakKaydet(); fakCiz(); }) }, '+ Konu ekle'), el('span', { class: 'soluk' }, 'Her konuya istediğiniz kadar PPT, PDF ya da başka dosya ekleyebilirsiniz.')));
+  if (!ders.konular.length) { g.append(el('div', { class: 'bosDurum' }, el('h2', null, 'Henüz konu yok'), el('p', null, 'Önce bir konu başlığı oluşturun; sonra sunum ve PDF dosyalarınızı o konunun kutusuna sürükleyin, seçin ya da yapıştırın.'), el('button', { class: 'dg ana', onclick: () => adSor('Konu adı', 'Genel', v => { ders.konular.push({ id: uid(), ad: v, dosyalar: [] }); fakKaydet(); fakCiz(); }) }, 'İlk konuyu ekle'))); return; }
+  const liste = el('div', { class: 'fkKonular' }); g.append(liste);
+  ders.konular.forEach((kn, ki) => {
+    kn.dosyalar = kn.dosyalar || [];
+    const secici = el('input', { type: 'file', multiple: true, style: 'display:none', onchange: e => { dosyaEkle(ders, kn, [...e.target.files]); e.target.value = ''; } });
+    const kutu = el('div', { class: 'fkDrop', tabindex: 0, title: 'Dosyaları sürükleyip bırakın, tıklayıp seçin ya da kutuya tıklayıp Ctrl+V ile yapıştırın', onclick: () => secici.click(), onkeydown: e => { if (e.key === 'Enter') secici.click(); } },
+      el('b', null, 'PPT / PDF ekle'), el('span', null, 'Buraya sürükleyin · tıklayıp seçin · ya da tıklayıp Ctrl+V ile yapıştırın'));
+    ['dragenter', 'dragover'].forEach(o => kutu.addEventListener(o, e => { e.preventDefault(); e.stopPropagation(); kutu.classList.add('ustte'); }));
+    ['dragleave', 'drop'].forEach(o => kutu.addEventListener(o, e => { e.preventDefault(); e.stopPropagation(); kutu.classList.remove('ustte'); }));
+    kutu.addEventListener('drop', e => dosyaEkle(ders, kn, [...e.dataTransfer.files]));
+    kutu.addEventListener('paste', e => { const f = [...(e.clipboardData.files || [])]; if (f.length) { e.preventDefault(); e.stopPropagation(); dosyaEkle(ders, kn, f); } else tost('Panoda dosya yok. Dosyayı Dosya Gezgini’nde kopyalayıp (Ctrl+C) buraya yapıştırın.', true); });
+    const dosyalar = kn.dosyalar.map(f => { const [t, r] = dosyaSimge(f.ad); return el('div', { class: 'fkDosya' }, el('span', { class: 'fkTur', style: 'background:' + r }, t), el('div', { class: 'fkDAd' }, el('b', null, f.ad), el('small', null, boyutYaz(f.boyut) + ' · ' + new Date(f.t).toLocaleDateString('tr-TR'))),
+      el('button', { class: 'dg', onclick: () => dosyaGoster(f) }, /^(pdf|png|jpe?g|gif|webp)$/.test(uzanti(f.ad)) ? 'Görüntüle' : 'Aç'), el('button', { class: 'dg', onclick: () => dosyaIndir(f) }, 'İndir'),
+      el('button', { class: 'dg tehlike', title: 'Dosyayı sil', onclick: () => onayla('“' + f.ad + '” silinsin mi?', 'Sil', async () => { await Depo.sil('fak:f:' + f.id); kn.dosyalar = kn.dosyalar.filter(x => x !== f); fakKaydet(); fakCiz(); }) }, '×')); });
+    liste.append(el('section', { class: 'fkKonu' }, el('header', null, el('h4', null, (ki + 1) + '. ' + kn.ad), el('span', { class: 'soluk' }, kn.dosyalar.length + ' dosya'),
+      el('div', { class: 'fkKDg' }, el('button', { class: 'dg', title: 'Yukarı', disabled: ki === 0 ? '' : null, onclick: () => { ders.konular.splice(ki - 1, 0, ders.konular.splice(ki, 1)[0]); fakKaydet(); fakCiz(); } }, '↑'), el('button', { class: 'dg', title: 'Aşağı', disabled: ki === ders.konular.length - 1 ? '' : null, onclick: () => { ders.konular.splice(ki + 1, 0, ders.konular.splice(ki, 1)[0]); fakKaydet(); fakCiz(); } }, '↓'),
+        el('button', { class: 'dg', onclick: () => adSor('Konu adı', kn.ad, v => { kn.ad = v; fakKaydet(); fakCiz(); }) }, 'Adı değiştir'),
+        el('button', { class: 'dg tehlike', onclick: () => onayla('“' + kn.ad + '” konusu ve içindeki ' + kn.dosyalar.length + ' dosya silinsin mi?', 'Konuyu sil', async () => { for (const f of kn.dosyalar) await Depo.sil('fak:f:' + f.id); ders.konular.splice(ki, 1); fakKaydet(); fakCiz(); }) }, 'Sil'))),
+      kn.dosyalar.length ? el('div', { class: 'fkDosyalar' }, dosyalar) : null, kutu, secici));
+  });
+}
+async function dosyaEkle(ders, kn, dosyalar) {
+  if (!dosyalar.length) return; if (!Depo.db) return tost('Tarayıcı depolaması kullanılamıyor (gizli pencere olabilir). Dosyalar kaydedilemedi.', true);
+  let n = 0; for (const f of dosyalar) {
+    if (f.size > 300 * 1048576) { tost('“' + f.name + '” 300 MB’tan büyük; eklenmedi.', true); continue; }
+    const id = uid(), tur = f.type || DOSYA_TUR[uzanti(f.name)] || 'application/octet-stream', ok = await Depo.yaz('fak:f:' + id, { ad: f.name, tur, blob: f });
+    if (!ok) { tost('“' + f.name + '” kaydedilemedi (depolama dolu olabilir).', true); continue; }
+    kn.dosyalar.push({ id, ad: f.name, boyut: f.size, tur, t: Date.now() }); n++;
+  }
+  if (n) { fakKaydet(); tost(n + ' dosya eklendi'); } fakCiz();
+}
+async function dosyaAl(f) { const k = await Depo.oku('fak:f:' + f.id); if (!k) { tost('Dosya bu tarayıcıda bulunamadı.', true); return null; } return new Blob([k.blob], { type: DOSYA_TUR[uzanti(f.ad)] || k.tur || 'application/octet-stream' }); }
+async function dosyaIndir(f) { const b = await dosyaAl(f); if (b) indir(b, f.ad); }
+async function dosyaGoster(f) {
+  const b = await dosyaAl(f); if (!b) return; const u = uzanti(f.ad), url = URL.createObjectURL(b); let ic;
+  if (u === 'pdf') ic = el('iframe', { src: url, class: 'fkOnizle', title: f.ad });
+  else if (/^(png|jpe?g|gif|webp)$/.test(u)) ic = el('div', { class: 'icerik', style: 'text-align:center' }, el('img', { src: url, style: 'max-width:100%;max-height:75vh' }));
+  else ic = el('div', { class: 'icerik' }, el('p', null, /^pp/.test(u) ? 'PowerPoint sunumları tarayıcıda önizlenemez; “İndir” ile bilgisayarınızda PowerPoint’te açın. İpucu: sunumu PDF olarak da kaydedip eklerseniz burada okuyabilirsiniz.' : 'Bu dosya türü tarayıcıda önizlenemez; “İndir” ile açabilirsiniz.'));
+  modalAc({ baslik: f.ad, alt: boyutYaz(f.boyut), sinif: 'fkTam', govde: ic, odak: false, kapaninca: () => setTimeout(() => URL.revokeObjectURL(url), 500), dugmeler: [{ ad: 'İndir', is: () => { indir(b, f.ad); return false; } }, { ad: 'Kapat', ana: true }] });
+}
+// ---------- SORU BANKASI ----------
+const HARF = 'ABCDE';
+function soruCiz(g, ders) {
+  const S = ders.sorular, ara = Fak.ara.toLocaleLowerCase('tr');
+  g.append(el('div', { class: 'arac' }, el('button', { class: 'dg ana', onclick: () => soruForm(ders) }, '+ Soru ekle'), el('button', { class: 'dg', onclick: () => topluEkle(ders) }, 'Toplu ekle (yapıştır)'), el('button', { class: 'dg', disabled: S.length ? null : '', onclick: () => testBaslat(ders) }, 'Test çöz'), el('span', { class: 'ayrac' }),
+    el('input', { type: 'search', placeholder: 'Sorularda ara…', value: Fak.ara, style: 'width:200px', oninput: e => { Fak.ara = e.target.value; listeyiYenile(); } }), el('span', { class: 'soluk' }, S.length + ' soru'), el('span', { class: 'ayrac' }),
+    el('button', { class: 'dg', disabled: S.length ? null : '', onclick: () => indir(sorularMetin(ders), ders.ad.replace(/[^\p{L}\p{N} _-]+/gu, '') + ' - sorular.txt', 'text/plain;charset=utf-8') }, 'Metin olarak indir')));
+  const L = el('div', { class: 'fkSorular' }); g.append(L);
+  function listeyiYenile() {
+    L.innerHTML = ''; const a = Fak.ara.toLocaleLowerCase('tr'); let n = 0;
+    S.forEach((q, i) => { if (a && !(q.s + ' ' + q.o.join(' ') + ' ' + q.a).toLocaleLowerCase('tr').includes(a)) return; n++;
+      L.append(el('article', { class: 'fkSoru' }, el('div', { class: 'fkSBas' }, el('b', null, (i + 1) + '.'), el('div', { class: 'fkSMetin' }, q.s), el('button', { class: 'dg', onclick: () => soruForm(ders, q) }, 'Düzenle'), el('button', { class: 'dg tehlike', onclick: () => onayla('Bu soru silinsin mi?', 'Sil', () => { S.splice(S.indexOf(q), 1); fakKaydet(); fakCiz(); }) }, '×')),
+        q.o.length ? el('ol', { class: 'fkSec' }, q.o.map((m, j) => el('li', { class: j === q.d ? 'dogru' : '' }, el('span', null, HARF[j]), m))) : null,
+        q.a || (!q.o.length) ? el('details', null, el('summary', null, q.o.length ? 'Açıklama' : 'Cevabı göster'), el('div', { class: 'fkAcik' }, q.a || '(cevap girilmemiş)')) : null)); });
+    if (!n) L.append(el('div', { class: 'bosDurum' }, el('h2', null, S.length ? 'Eşleşen soru yok' : 'Soru bankası boş'), el('p', null, S.length ? 'Aramayı değiştirin.' : '“+ Soru ekle” ile tek tek, “Toplu ekle” ile de bir metinden birçok soru ekleyebilirsiniz.')));
+  }
+  listeyiYenile();
+}
+function sorularMetin(ders) { return ders.sorular.map((q, i) => (i + 1) + '. ' + q.s + '\n' + q.o.map((m, j) => HARF[j] + ') ' + m).join('\n') + (q.o.length ? '\nCevap: ' + HARF[q.d] : '\nCevap: ' + q.a) + (q.o.length && q.a ? '\nAçıklama: ' + q.a : '')).join('\n\n') + '\n'; }
+function soruForm(ders, q) {
+  const s = el('textarea', { rows: 3, style: 'width:100%', placeholder: 'Soru metni' }, q ? q.s : ''), sec = HARF.split('').map((h, j) => el('input', { type: 'text', value: q && q.o[j] || '', placeholder: 'Seçenek ' + h + (j > 1 ? ' (isteğe bağlı)' : ''), style: 'flex:1' })),
+    dg = el('select', null, el('option', { value: -1 }, 'Açık uçlu (seçenek yok)'), HARF.split('').map((h, j) => el('option', { value: j }, h))), a = el('textarea', { rows: 3, style: 'width:100%', placeholder: 'Çoktan seçmeli ise açıklama; açık uçlu ise cevap anahtarı' }, q ? q.a : '');
+  if (q && q.o.length) dg.value = q.d;
+  modalAc({ baslik: q ? 'Soruyu düzenle' : 'Yeni soru', sinif: 'orta', govde: el('div', { class: 'icerik' }, el('label', null, 'Soru', s), el('div', { class: 'fkSecForm' }, sec.map((x, j) => el('div', { class: 'satir' }, el('b', null, HARF[j]), x))), el('div', { class: 'satir', style: 'margin:10px 0' }, el('label', null, 'Doğru seçenek: ', dg)), el('label', null, 'Açıklama / cevap', a)), dugmeler: [{ ad: 'Vazgeç' }, {
+    ad: 'Kaydet', ana: true, is: () => {
+      if (!s.value.trim()) throw new Error('Soru metni boş olamaz.'); const dolu = sec.map((x, j) => [j, x.value.trim()]).filter(x => x[1]); let o = [], d = -1;
+      if (dolu.length) { if (dolu.length < 2) throw new Error('En az iki seçenek yazın ya da hiç yazmayın (açık uçlu).'); const dj = +dg.value; if (dj < 0 || !dolu.some(x => x[0] === dj)) throw new Error('Doğru seçeneği, dolu bir harf olarak işaretleyin.'); o = dolu.map(x => x[1]); d = dolu.findIndex(x => x[0] === dj); } else if (!a.value.trim()) throw new Error('Seçenek yoksa cevap anahtarını “Açıklama / cevap” kutusuna yazın.');
+      const n = { id: q ? q.id : uid(), s: s.value.trim(), o, d, a: a.value.trim() }; if (q) Object.assign(q, n); else ders.sorular.push(n); fakKaydet(); fakCiz();
+    }
+  }] });
+}
+function topluAyristir(metin) {
+  const out = []; let atla = 0;
+  for (const b of metin.replace(/\r/g, '').split(/\n\s*\n/)) {
+    const sat = b.split('\n').map(x => x.trim()).filter(Boolean); if (!sat.length) continue; let s = [], o = [], dg = null, a = [], mod = 's', t;
+    for (const l of sat) {
+      if ((t = l.match(/^([A-Ea-e])\s*[\)\.]\s*(.*)$/))) { o.push({ h: t[1].toUpperCase(), m: t[2] }); mod = 'o'; }
+      else if ((t = l.match(/^(?:doğru\s+cevap|cevap|doğru|yanıt)\s*[:\-]\s*(.*)$/i))) { dg = t[1].trim(); mod = 'c'; }
+      else if ((t = l.match(/^(?:açıklama|not)\s*[:\-]\s*(.*)$/i))) { a.push(t[1]); mod = 'a'; }
+      else if (mod === 's') s.push(l); else if (mod === 'o') o[o.length - 1].m += ' ' + l; else if (mod === 'a') a.push(l); else dg += ' ' + l;
+    }
+    const soru = s.join(' ').replace(/^\s*\d+\s*[\.\)]\s*/, '').trim(); if (!soru) { atla++; continue; }
+    if (o.length >= 2) { let di = -1; if (dg) { const h = dg.match(/^([A-Ea-e])(?:\s*[\)\.]|\s*$|\s*[-–:])/); if (h) di = o.findIndex(x => x.h === h[1].toUpperCase()); if (di < 0) di = o.findIndex(x => x.m.toLocaleLowerCase('tr') === dg.toLocaleLowerCase('tr')); } if (di < 0) { atla++; continue; } out.push({ id: uid(), s: soru, o: o.map(x => x.m), d: di, a: a.join(' ') }); }
+    else if (dg || a.length) out.push({ id: uid(), s: soru, o: [], d: -1, a: [dg, ...a].filter(Boolean).join(' ') }); else atla++;
+  }
+  return { out, atla };
+}
+function topluEkle(ders) {
+  const t = el('textarea', { rows: 14, style: 'width:100%;font-family:ui-monospace,Consolas,monospace;font-size:12.5px', placeholder: 'Soruları buraya yapıştırın…' });
+  modalAc({ baslik: 'Soruları toplu ekle', sinif: 'orta', govde: el('div', { class: 'icerik' }, el('p', null, 'Her soru bir blok; bloklar arasında boş satır bırakın. Biçim:'), el('pre', { class: 'fkOrnek' }, '1. Bir olayın olasılığı en çok hangi aralıktadır?\nA) -1 ile 1\nB) 0 ile 1\nC) 0 ile 100\nCevap: B\nAçıklama: Olasılık 0 ile 1 arasındadır.\n\nBayes teoremini yazınız.\nCevap: P(A|B) = P(B|A)P(A) / P(B)'), el('p', { class: 'soluk' }, 'Seçenek (A–E) yoksa soru açık uçlu sayılır; “Cevap:” satırı cevap anahtarı olur.'), t),
+    dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Ekle', ana: true, is: () => { const r = topluAyristir(t.value); if (!r.out.length) throw new Error('Tanınan soru bulunamadı. Doğru cevap satırını (Cevap: B) unutmayın.'); ders.sorular.push(...r.out); fakKaydet(); fakCiz(); tost(r.out.length + ' soru eklendi' + (r.atla ? ' · ' + r.atla + ' blok tanınmadı, atlandı' : ''), !!r.atla); } }] });
+}
+function testBaslat(ders) {
+  const n = el('input', { type: 'number', min: 1, max: ders.sorular.length, value: Math.min(10, ders.sorular.length), style: 'width:80px' }), k = el('input', { type: 'checkbox', checked: true });
+  modalAc({ baslik: 'Test çöz', alt: ders.ad, sinif: 'dar', govde: el('div', { class: 'icerik' }, el('p', null, 'Soru bankanızda ' + ders.sorular.length + ' soru var.'), el('label', null, 'Kaç soru çözmek istersiniz? ', n), el('br'), el('label', { style: 'display:block;margin-top:8px' }, k, ' Soruları karıştır')), dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Başla', ana: true, is: () => { let L = ders.sorular.slice(); if (k.checked) L.sort(() => Math.random() - .5); L = L.slice(0, Math.max(1, Math.min(L.length, +n.value || 1))); setTimeout(() => testCoz(ders, L), 0); } }] });
+}
+function testCoz(ders, L) {
+  const kap = el('div', { class: 'icerik fkTest' }); let i = 0, dogru = 0; const yanlis = [];
+  const m = modalAc({ baslik: 'Test', alt: ders.ad, sinif: 'orta', govde: kap, odak: false, dugmeler: [{ ad: 'Kapat' }] });
+  function bitis() { kap.innerHTML = ''; const y = Math.round(100 * dogru / L.length); kap.append(el('h3', null, 'Sonuç: ' + dogru + ' / ' + L.length + ' doğru (%' + y + ')'), el('p', null, y >= 80 ? 'Çok iyi gidiyorsunuz.' : y >= 50 ? 'Fena değil; yanlışlarınıza bir göz atın.' : 'Konuyu biraz daha tekrar edin.'), yanlis.length ? el('div', null, el('h4', null, 'Yanlış / bilemediğiniz sorular'), el('ol', null, yanlis.map(q => el('li', null, q.s, el('div', { class: 'fkAcik' }, q.o.length ? 'Doğru: ' + HARF[q.d] + ') ' + q.o[q.d] : q.a))))) : null,
+    el('div', { class: 'satir', style: 'margin-top:12px' }, yanlis.length ? el('button', { class: 'dg ana', onclick: () => { L = yanlis.slice(); yanlis.length = 0; i = 0; dogru = 0; goster(); } }, 'Yanlışları tekrar çöz') : null, el('button', { class: 'dg', onclick: () => { L.sort(() => Math.random() - .5); yanlis.length = 0; i = 0; dogru = 0; goster(); } }, 'Baştan başla'))); }
+  function goster() {
+    if (i >= L.length) return bitis(); const q = L[i]; kap.innerHTML = ''; let cevaplandi = false;
+    const ilerle = () => el('button', { class: 'dg ana', style: 'margin-top:10px', onclick: () => { i++; goster(); } }, i + 1 < L.length ? 'Sonraki soru' : 'Sonucu gör');
+    const alt = el('div'); kap.append(el('small', { class: 'soluk' }, 'Soru ' + (i + 1) + ' / ' + L.length), el('p', { class: 'fkTSoru' }, q.s), alt);
+    if (q.o.length) { const bt = q.o.map((mt, j) => el('button', { class: 'fkSecDg', onclick: () => { if (cevaplandi) return; cevaplandi = true; bt.forEach((b, x) => { if (x === q.d) b.classList.add('dogru'); else if (x === j) b.classList.add('yanlis'); b.disabled = true; }); if (j === q.d) dogru++; else yanlis.push(q); alt.append(q.a ? el('div', { class: 'fkAcik' }, q.a) : null, ilerle()); } }, el('span', null, HARF[j]), mt)); alt.append(...bt); }
+    else { alt.append(el('button', { class: 'dg', onclick: e => { e.target.remove(); alt.append(el('div', { class: 'fkAcik' }, q.a), el('div', { class: 'satir', style: 'margin-top:10px' }, el('button', { class: 'dg ana', onclick: () => { dogru++; i++; goster(); } }, 'Bildim'), el('button', { class: 'dg', onclick: () => { yanlis.push(q); i++; goster(); } }, 'Bilemedim'))); } }, 'Cevabı göster')); }
+  }
+  goster();
+}
+// ---------- NOT DEFTERİ ----------
+function notCiz(g, ders) {
+  const t = el('textarea', { class: 'fkNot', spellcheck: 'true', placeholder: 'Bu derse ait notlarınızı buraya yazın. Yazdıkça otomatik kaydedilir.', oninput: () => { ders.not = t.value; sayac.textContent = t.value.length.toLocaleString('tr-TR') + ' karakter'; fakKaydet(); } }, ders.not || ''), sayac = el('span', { class: 'soluk' }, (ders.not || '').length.toLocaleString('tr-TR') + ' karakter');
+  g.append(el('div', { class: 'arac' }, el('span', { class: 'soluk' }, 'Otomatik kaydedilir'), sayac, el('span', { class: 'ayrac' }), el('button', { class: 'dg', onclick: () => { if (!ders.not.trim()) return tost('Not defteri boş', true); indir(ders.not, ders.ad.replace(/[^\p{L}\p{N} _-]+/gu, '') + ' - notlar.txt', 'text/plain;charset=utf-8'); } }, 'TXT olarak indir')), t);
+}
+// ---------- YEDEK ----------
+async function fakYedekAl() {
+  const dosyali = Fak.d.donemler.some(d => d.dersler.some(x => x.konular.some(k => (k.dosyalar || []).length)));
+  const yap = async (dosya) => { const y = { tur: 'istatistik-fakultesi-yedek', surum: 1, tarih: new Date().toISOString(), veri: Fak.d, dosyalar: {} };
+    if (dosya) { tost('Dosyalar hazırlanıyor…'); for (const d of Fak.d.donemler) for (const x of d.dersler) for (const k of x.konular) for (const f of k.dosyalar || []) { const b = await dosyaAl(f); if (b) y.dosyalar[f.id] = await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result.split(',')[1]); fr.readAsDataURL(b); }); } }
+    indir(JSON.stringify(y), 'istatistik-fakultesi-yedek.json', 'application/json'); tost('Yedek indirildi'); };
+  if (!dosyali) return yap(false);
+  modalAc({ baslik: 'Yedekle', sinif: 'dar', govde: el('div', { class: 'icerik' }, el('p', null, 'Soru bankası, notlar ve ders listesi her zaman yedeğe girer. PPT/PDF dosyalarını da eklerseniz yedek dosyası büyür (dosya boyutlarının yaklaşık 1,4 katı).')), dugmeler: [{ ad: 'Dosyasız (küçük)', is: () => { yap(false); } }, { ad: 'Dosyalarla birlikte', ana: true, is: () => { yap(true); } }] });
+}
+function fakYedekYukle() {
+  const i = el('input', { type: 'file', accept: '.json,application/json', onchange: async e => { const f = e.target.files[0]; if (!f) return; try { const y = JSON.parse(await f.text()); if (y.tur !== 'istatistik-fakultesi-yedek' || !y.veri || !Array.isArray(y.veri.donemler)) throw 0;
+    onayla('Yedek yüklenirse şu anki fakülte verisi (konular, sorular, notlar) yedekteki ile DEĞİŞTİRİLİR. Devam edilsin mi?', 'Yedeği yükle', async () => { for (const id in (y.dosyalar || {})) { const u = Uint8Array.from(atob(y.dosyalar[id]), c => c.charCodeAt(0)); let ad = 'dosya'; y.veri.donemler.forEach(d => d.dersler.forEach(x => x.konular.forEach(k => (k.dosyalar || []).forEach(ff => { if (ff.id === id) ad = ff.ad; })))); await Depo.yaz('fak:f:' + id, { ad, tur: DOSYA_TUR[uzanti(ad)] || 'application/octet-stream', blob: new Blob([u], { type: DOSYA_TUR[uzanti(ad)] || '' }) }); }
+      Fak.d = y.veri; Fak.dn = 0; Fak.ders = null; await Depo.yaz('fak:meta', Fak.d); fakCiz(); tost('Yedek yüklendi'); }); } catch (x) { tost('Bu dosya bir fakülte yedeği gibi görünmüyor.', true); } } }); i.click();
+}
+// ---------- menü girişi ----------
+MENU.push({ ad: 'İstatistik Fakültesi', dogrudan: true, is: () => sekmeGit('fak') });
 
 </script>
 </body>
