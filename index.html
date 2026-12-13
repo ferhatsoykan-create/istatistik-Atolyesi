@@ -304,6 +304,77 @@ table.duz th{background:#eaf0f5}
 .fkR3{background:#eef6f6}
 .fkGovde{min-height:0}
 @media (max-width:700px){.fkBas{display:none}.fkEt{display:none}.fkR{padding:0 6px}}
+/* ===== soru penceresi ===== */
+.spKok{position:fixed;inset:0;z-index:120;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:12px}
+.spKok.kucuk{display:none}
+.spPen{--spz:1;position:relative;background:var(--yuzey);color:var(--murekkep);border-radius:12px;box-shadow:0 26px 80px rgba(0,0,0,.45);width:min(1100px,100%);height:min(900px,100%);display:flex;flex-direction:column;overflow:hidden}
+.spPen.tam{width:100%;height:100%;border-radius:0}
+.spUst{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--cizgi);background:var(--vurguAcik);flex-wrap:wrap}
+.spBaslik{display:flex;flex-direction:column;min-width:0}.spBaslik b{font-size:14px}.spBaslik small{color:var(--ikincil);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:36vw}
+.spAy{width:1px;height:20px;background:var(--cizgi)}.spYay{flex:1}
+.spSay{font-weight:600}.spSureK{color:var(--ikincil);font-variant-numeric:tabular-nums}
+.spSkor span{margin-left:8px;font-weight:600}.spSkor .d,.spOzet .d{color:var(--iyi)}.spSkor .y,.spOzet .y{color:var(--hata)}.spSkor .b,.spOzet .b{color:var(--soluk)}
+.spTb{border:1px solid var(--cizgi);background:var(--yuzey);border-radius:7px;padding:5px 10px;font-weight:600;line-height:1.2}
+.spTb:hover{background:var(--vurguAcik)}.spTb.on{background:var(--vurgu);color:#fff;border-color:var(--vurgu)}.spTb.kapat{color:var(--hata)}
+.spTb.nokta::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#e11d48;margin-left:6px}
+.spRozet{background:var(--vurgu);color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:3px}
+.spArac{display:flex;gap:6px;padding:7px 12px;border-bottom:1px solid var(--cizgi2);flex-wrap:wrap;background:var(--yuzey)}
+.spGovde{flex:1;min-height:0;overflow:auto;position:relative}
+.spSarmal{position:relative;padding:18px 22px 40px;min-height:100%}
+.spIcerik{position:relative;font-size:calc(16px * var(--spz));line-height:1.55;max-width:900px;margin:0 auto}
+.spInkCv{position:absolute;left:0;top:0;pointer-events:none;z-index:4}
+.spSarmal.yaz{cursor:crosshair}.spSarmal.yaz .spSec{cursor:crosshair}
+.spQ{font-size:1.12em;font-weight:600;white-space:pre-wrap;margin:6px 0 16px}
+.spQMeta{display:flex;gap:6px;flex-wrap:wrap}.spPill{font-size:12px;background:var(--vurguAcik);color:var(--vurgu2);border-radius:10px;padding:1px 9px}.spPill.iyi{background:#dcf5e7;color:var(--iyi)}.spPill.kotu{background:#fde4e2;color:var(--hata)}
+.spSecler{display:flex;flex-direction:column;gap:8px}
+.spSec{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1.5px solid var(--cizgi);background:var(--yuzey);border-radius:9px;padding:9px 12px;font-size:1em}
+.spSec:hover:not(:disabled){border-color:var(--vurgu);background:var(--vurguAcik)}
+.spSec .spH{flex:none;width:1.6em;height:1.6em;border-radius:50%;background:var(--kagit);display:grid;place-items:center;font-weight:700;font-size:.85em}
+.spSec.dogru{border-color:var(--iyi);background:#e6f6ee}.spSec.dogru .spH{background:var(--iyi);color:#fff}.spSec.yanlis{border-color:var(--hata);background:#fdecea}.spSec.yanlis .spH{background:var(--hata);color:#fff}
+.spSec:disabled{cursor:default;color:inherit}
+.spAc{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.spSonuc{font-weight:700;padding:8px 12px;border-radius:8px}.spSonuc.iyi{background:#dcf5e7;color:var(--iyi)}.spSonuc.kotu{background:#fde4e2;color:var(--hata)}.spSonuc.bos{background:var(--kagit);color:var(--ikincil)}
+.spAcik{background:var(--not);border-left:4px solid var(--notKenar);padding:9px 12px;border-radius:6px;font-size:.95em;white-space:pre-wrap}
+.spAlt{display:flex;gap:8px;padding:9px 12px;border-top:1px solid var(--cizgi);background:var(--yuzey)}
+.spKisa{display:flex;gap:12px;flex-wrap:wrap;padding:4px 12px 6px;font-size:11.5px;color:var(--soluk);border-top:1px solid var(--cizgi2)}
+.spKalemCub{position:sticky;top:0;z-index:6;background:var(--yuzey);border-bottom:1px solid var(--cizgi);padding:6px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.spKCub{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.spSw{width:24px;height:24px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--cizgi);background:var(--c)}.spSw.on{box-shadow:0 0 0 2.5px var(--vurgu)}
+.spB{border:1px solid var(--cizgi);background:var(--yuzey);border-radius:6px;padding:3px 9px;line-height:1.3;text-decoration:none;color:inherit}.spB.on{background:var(--vurgu);color:#fff;border-color:var(--vurgu)}.spB.bitti{background:var(--iyi);color:#fff;border-color:var(--iyi)}
+.spChip{position:fixed;right:16px;bottom:16px;z-index:121;background:var(--vurgu);color:#fff;border:0;border-radius:22px;padding:10px 18px;font-weight:700;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.spBitisB{margin:0 0 6px}.spOzet{display:flex;gap:16px;flex-wrap:wrap;font-weight:700;margin:8px 0 14px}
+.spYanlis li{margin-bottom:12px}
+/* paneller */
+.spPanel{position:absolute;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.35);display:flex;flex-direction:column;max-width:calc(100% - 10px);max-height:calc(100% - 10px);min-width:260px;resize:both;overflow:hidden}
+.spPanel.hide{display:none}.spPanel.kiv{height:auto!important;resize:none}.spPanel.kiv .spPGov{display:none}
+.spPanel.maks{left:6px!important;top:6px!important;width:calc(100% - 12px)!important;height:calc(100% - 12px)!important}
+.spPBas{display:flex;align-items:center;gap:5px;padding:6px 8px;background:var(--vurgu);color:#fff;cursor:move;user-select:none;touch-action:none}
+.spPB{border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:5px;width:24px;height:22px;line-height:1}
+.spPGov{flex:1;min-height:0;overflow:auto;padding:10px}
+.spAiK{display:flex;flex-direction:column;gap:9px}.spAiK .satir{display:flex;gap:6px;flex-wrap:wrap}
+.spAiTa,.spNotTa,.spHTa{width:100%;resize:vertical;border:1px solid var(--cizgi);border-radius:7px;padding:8px;font-size:13px;font-family:inherit}
+.spChipS{display:flex;gap:5px;flex-wrap:wrap}.spChipB{border:1px solid var(--cizgi);background:var(--yuzey);border-radius:14px;padding:3px 10px;font-size:12.5px}.spChipB.on{background:var(--vurgu);color:#fff;border-color:var(--vurgu)}
+.spYtQ{display:flex;flex-direction:column;align-items:flex-start;text-align:left;width:100%;border:1px solid var(--cizgi);background:var(--yuzey);border-radius:8px;padding:7px 10px;margin-top:6px}.spYtQ:hover{background:var(--vurguAcik)}.spYtQ small{color:var(--ikincil)}
+.spGir{width:100%;border:1px solid var(--cizgi);border-radius:7px;padding:7px 9px;font-size:14px}.spGir.sm{width:90px;padding:4px 6px}
+.spVEkle{display:flex;flex-direction:column;gap:6px}.spVL{display:flex;flex-direction:column;gap:5px}.spVI{display:flex;gap:5px;align-items:center}.spVAd{flex:1;text-align:left;border:1px solid var(--cizgi);background:var(--yuzey);border-radius:6px;padding:5px 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.spVO{display:flex;flex-direction:column;gap:4px}.spYt{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
+.spHSek{display:flex;flex-direction:column;gap:8px}.spHSek.hide{display:none}
+.spSek{display:flex;gap:4px;margin-bottom:8px}.spSek button{flex:1;border:1px solid var(--cizgi);background:var(--yuzey);border-radius:6px;padding:4px}.spSek button.on{background:var(--vurgu);color:#fff;border-color:var(--vurgu)}
+.spHSon{font-size:26px;font-weight:700;text-align:right;padding:6px 8px;background:var(--kagit);border-radius:7px;min-height:44px;overflow:auto;font-variant-numeric:tabular-nums}.spHSon.hata{font-size:13px;color:var(--hata);font-weight:600}
+.spKeys{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.spKey{border:1px solid var(--cizgi);background:var(--yuzey);border-radius:7px;padding:8px 0;font-size:14px;font-weight:600}.spKey:hover{background:var(--vurguAcik)}.spKey.sy{background:#f8fafc}.spKey.op{background:#eaf1fb}.spKey.es{background:var(--vurgu);color:#fff;border-color:var(--vurgu)}
+.spHBas{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ikincil)}
+.spHGec{max-height:120px;overflow:auto;font-size:12.5px}.spHG{display:flex;justify-content:space-between;gap:8px;padding:2px 4px;cursor:pointer;border-bottom:1px solid var(--cizgi2)}.spHG:hover{background:var(--vurguAcik)}
+.spHTab table{width:100%;border-collapse:collapse;font-size:13px}.spHTab td{padding:3px 6px;border-bottom:1px solid var(--cizgi2)}.spHTab td.sayi{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.spHPar{display:flex;gap:10px;flex-wrap:wrap}.spHSel{border:1px solid var(--cizgi);border-radius:6px;padding:4px}
+.spHSek .satir.kant{display:flex;gap:6px;align-items:center}
+/* tahta */
+.spTahta{display:flex;flex-direction:column;height:100%;gap:6px}.spTahtaBas{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.spPanel.spBoard .spPGov{display:flex;padding:6px}.spPanel.spBoard .spTahta{flex:1;min-height:0}
+.spTahtaAlan{position:relative;flex:1;min-height:200px;border:1px solid var(--cizgi);border-radius:8px;overflow:hidden;touch-action:none;cursor:crosshair}
+.spTahtaAlan canvas{position:absolute;inset:0}
+.zem-bos{background:#fff}.zem-kare{background:#fff linear-gradient(#e5e7eb 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#e5e7eb 1px,transparent 1px) 0 0/28px 28px}.zem-cizgi{background:#fff repeating-linear-gradient(#fff 0 31px,#cbd5e1 31px 32px)}.zem-koyu{background:#1f2937}
+@media (max-width:700px){.spPen{border-radius:0}.spKok{padding:0}.spPanel{min-width:200px}.spBaslik small{max-width:50vw}}
 
 </style>
 </head>
@@ -2337,7 +2408,7 @@ function soruCiz(g, ders) {
   function listeyiYenile() {
     L.innerHTML = ''; const a = Fak.ara.toLocaleLowerCase('tr'); let n = 0;
     S.forEach((q, i) => { if (a && !(q.s + ' ' + q.o.join(' ') + ' ' + q.a).toLocaleLowerCase('tr').includes(a)) return; n++;
-      L.append(el('article', { class: 'fkSoru' }, el('div', { class: 'fkSBas' }, el('b', null, (i + 1) + '.'), el('div', { class: 'fkSMetin' }, q.s), el('button', { class: 'dg', onclick: () => soruForm(ders, q) }, 'Düzenle'), el('button', { class: 'dg tehlike', onclick: () => onayla('Bu soru silinsin mi?', 'Sil', () => { S.splice(S.indexOf(q), 1); fakKaydet(); fakCiz(); }) }, '×')),
+      L.append(el('article', { class: 'fkSoru' }, el('div', { class: 'fkSBas' }, el('b', null, (i + 1) + '.'), el('div', { class: 'fkSMetin' }, q.s), el('button', { class: 'dg ana', title: 'Soru penceresinde çöz (kalem, hesap makinesi, tahta, video, yapay zekâ)', onclick: () => soruPencere(ders, S, { basla: i, baslik: 'Soru çöz', ders: (fakDers() || {}).ad }) }, 'Çöz'), el('button', { class: 'dg', onclick: () => soruForm(ders, q) }, 'Düzenle'), el('button', { class: 'dg tehlike', onclick: () => onayla('Bu soru silinsin mi?', 'Sil', () => { S.splice(S.indexOf(q), 1); fakKaydet(); fakCiz(); }) }, '×')),
         q.o.length ? el('ol', { class: 'fkSec' }, q.o.map((m, j) => el('li', { class: j === q.d ? 'dogru' : '' }, el('span', null, HARF[j]), m))) : null,
         q.a || (!q.o.length) ? el('details', null, el('summary', null, q.o.length ? 'Açıklama' : 'Cevabı göster'), el('div', { class: 'fkAcik' }, q.a || '(cevap girilmemiş)')) : null)); });
     if (!n) L.append(el('div', { class: 'bosDurum' }, el('h2', null, S.length ? 'Eşleşen soru yok' : 'Soru bankası boş'), el('p', null, S.length ? 'Aramayı değiştirin.' : '“+ Soru ekle” ile tek tek, “Toplu ekle” ile de bir metinden birçok soru ekleyebilirsiniz.')));
@@ -2380,7 +2451,7 @@ function topluEkle(ders) {
 }
 function testBaslat(ders) {
   const n = el('input', { type: 'number', min: 1, max: ders.sorular.length, value: Math.min(10, ders.sorular.length), style: 'width:80px' }), k = el('input', { type: 'checkbox', checked: true });
-  modalAc({ baslik: 'Test çöz', alt: ders.ad, sinif: 'dar', govde: el('div', { class: 'icerik' }, el('p', null, 'Soru bankanızda ' + ders.sorular.length + ' soru var.'), el('label', null, 'Kaç soru çözmek istersiniz? ', n), el('br'), el('label', { style: 'display:block;margin-top:8px' }, k, ' Soruları karıştır')), dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Başla', ana: true, is: () => { let L = ders.sorular.slice(); if (k.checked) L.sort(() => Math.random() - .5); L = L.slice(0, Math.max(1, Math.min(L.length, +n.value || 1))); setTimeout(() => testCoz(ders, L), 0); } }] });
+  modalAc({ baslik: 'Test çöz', alt: ders.ad, sinif: 'dar', govde: el('div', { class: 'icerik' }, el('p', null, 'Soru bankanızda ' + ders.sorular.length + ' soru var.'), el('label', null, 'Kaç soru çözmek istersiniz? ', n), el('br'), el('label', { style: 'display:block;margin-top:8px' }, k, ' Soruları karıştır')), dugmeler: [{ ad: 'Vazgeç' }, { ad: 'Başla', ana: true, is: () => { let L = ders.sorular.slice(); if (k.checked) L.sort(() => Math.random() - .5); L = L.slice(0, Math.max(1, Math.min(L.length, +n.value || 1))); setTimeout(() => soruPencere(ders, L, { baslik: 'Test', ders: (fakDers() || {}).ad }), 0); } }] });
 }
 function testCoz(ders, L) {
   const kap = el('div', { class: 'icerik fkTest' }); let i = 0, dogru = 0; const yanlis = [];
@@ -2418,6 +2489,272 @@ function fakYedekYukle() {
 // ---------- menü girişi ----------
 MENU.push({ ad: 'İstatistik Fakültesi', dogrudan: true, sekme: 'fak', is: () => sekmeGit('fak') });
 MENU.push({ ad: 'Matematik Enstitüsü', dogrudan: true, sekme: 'mat', is: () => sekmeGit('mat') });
+
+/* ===== SORU PENCERESİ: kalem, hesap makineleri, tahta, yapay zekâya sor, YouTube, video bağlantıları ===== */
+// ---------- çizim (kalem ve tahta için ortak) ----------
+class Cizim {
+  constructor(cv, o) { this.cv = cv; this.o = o || {}; this.strokes = o && o.strokes || []; this.cur = null; this.renk = '#e11d48'; this.kal = 4; this.silgi = false; this.aktif = false; this.sadeceKalem = false; this.dpr = Math.max(1, Math.min(2, window.devicePixelRatio || 1)); }
+  boyut(w, h) { const cv = this.cv; w = Math.max(1, Math.round(w)); h = Math.max(1, Math.round(h)); if (cv._w === w && cv._h === h) return; cv._w = w; cv._h = h; cv.width = w * this.dpr; cv.height = h * this.dpr; cv.style.width = w + 'px'; cv.style.height = h + 'px'; this.ciz(); }
+  _cizgi(ctx, s) {
+    const p = s.p; if (!p.length) return; ctx.save(); ctx.scale(this.dpr, this.dpr); ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = s.k * (s.e ? 3 : 1);
+    ctx.globalCompositeOperation = s.e ? 'destination-out' : 'source-over'; ctx.strokeStyle = s.c; ctx.fillStyle = s.c; ctx.beginPath();
+    if (p.length === 1) { ctx.arc(p[0][0], p[0][1], ctx.lineWidth / 2, 0, 7); ctx.fill(); }
+    else { ctx.moveTo(p[0][0], p[0][1]); for (let i = 1; i < p.length - 1; i++) { const mx = (p[i][0] + p[i + 1][0]) / 2, my = (p[i][1] + p[i + 1][1]) / 2; ctx.quadraticCurveTo(p[i][0], p[i][1], mx, my); } const l = p[p.length - 1]; ctx.lineTo(l[0], l[1]); ctx.stroke(); }
+    ctx.restore();
+  }
+  ciz() { const ctx = this.cv.getContext('2d'); ctx.clearRect(0, 0, this.cv.width, this.cv.height); for (const s of this.strokes) this._cizgi(ctx, s); if (this.cur) this._cizgi(ctx, this.cur); if (this.o.degisti) this.o.degisti(); }
+  konum(e) { const r = this.cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+  basla(e) { this.cur = { p: [this.konum(e)], c: this.renk, k: this.kal, e: this.silgi }; this.ciz(); }
+  ilerle(e) { if (!this.cur) return; const ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; for (const x of (ev.length ? ev : [e])) this.cur.p.push(this.konum(x)); const ctx = this.cv.getContext('2d'); if (this.silgi) this.ciz(); else { ctx.clearRect(0, 0, this.cv.width, this.cv.height); for (const s of this.strokes) this._cizgi(ctx, s); this._cizgi(ctx, this.cur); } }
+  bitir() { if (!this.cur) return; this.strokes.push(this.cur); this.cur = null; this.ciz(); }
+  geri() { this.strokes.pop(); this.ciz(); }
+  temizle() { this.strokes.length = 0; this.ciz(); }
+  bagla(alan) { // alan: olayların dinleneceği öğe
+    const uygun = e => this.aktif && (e.pointerType === 'pen' || !this.sadeceKalem) && (e.button === 0 || e.pointerType !== 'mouse');
+    alan.addEventListener('pointerdown', e => { if (!uygun(e)) return; e.preventDefault(); e.stopPropagation(); try { alan.setPointerCapture(e.pointerId); } catch (x) { } this.pid = e.pointerId; this.basla(e); }, true);
+    alan.addEventListener('pointermove', e => { if (this.cur && e.pointerId === this.pid) { e.preventDefault(); this.ilerle(e); } }, true);
+    const son = e => { if (this.cur && e.pointerId === this.pid) { e.preventDefault(); this.bitir(); } };
+    alan.addEventListener('pointerup', son, true); alan.addEventListener('pointercancel', son, true);
+  }
+}
+const SP_RENK = ['#e11d48', '#2563eb', '#111827', '#16a34a', '#f59e0b'];
+function spKalemCubugu(cz, opts) { // renk/kalınlık/silgi/geri al/temizle düğmeleri
+  opts = opts || {}; const kap = el('div', { class: 'spKCub' }); const renkB = [];
+  SP_RENK.forEach((c, i) => { const b = el('button', { class: 'spSw' + (i === 0 ? ' on' : ''), style: '--c:' + c, title: 'Renk', onclick: () => { cz.renk = c; cz.silgi = false; guncel(); } }); renkB.push([b, c]); kap.append(b); });
+  const kalB = [[2, '·', 'İnce'], [4, '•', 'Orta'], [8, '●', 'Kalın']].map(k => el('button', { class: 'spB' + (k[0] === 4 ? ' on' : ''), title: k[2], onclick: () => { cz.kal = k[0]; guncel(); } }, k[1]));
+  const sil = el('button', { class: 'spB', title: 'Silgi', onclick: () => { cz.silgi = !cz.silgi; guncel(); } }, '🧽');
+  function guncel() { renkB.forEach(([b, c]) => b.classList.toggle('on', !cz.silgi && cz.renk === c)); kalB.forEach((b, i) => b.classList.toggle('on', cz.kal === [2, 4, 8][i])); sil.classList.toggle('on', cz.silgi); }
+  kap.append(el('span', { class: 'spAy' }), ...kalB, el('span', { class: 'spAy' }), sil, el('button', { class: 'spB', title: 'Geri al', onclick: () => cz.geri() }, '↶'), el('button', { class: 'spB', title: 'Hepsini sil', onclick: () => cz.temizle() }, '🗑'));
+  if (opts.sadece) { const sk = el('button', { class: 'spB', title: 'Yalnızca kalem (stylus) yazsın; parmak şıklara dokunsun', onclick: () => { cz.sadeceKalem = !cz.sadeceKalem; sk.classList.toggle('on', cz.sadeceKalem); if (opts.guncelle) opts.guncelle(); } }, '🖊️ Yalnız kalem'); kap.append(sk); }
+  return kap;
+}
+// ---------- hesap makinesi: ifade çözücü ----------
+function spHesapla(src, deg, ans) {
+  let s = String(src).replace(/×/g, '*').replace(/÷/g, '/').replace(/[−–]/g, '-').replace(/π/g, ' pi ').replace(/√/g, ' sqrt ').replace(/²/g, '^2').replace(/³/g, '^3').replace(/,/g, '.').replace(/\s+/g, ' ').trim().toLowerCase();
+  if (!s) throw new Error('Boş ifade');
+  const tok = []; const re = /\s*(\d+\.?\d*(?:e[+-]?\d+)?|\.\d+|[a-z_][a-z0-9_]*|[-+*/^()!%;])/y; let m; re.lastIndex = 0;
+  while (re.lastIndex < s.length) { m = re.exec(s); if (!m) throw new Error('Tanınmayan karakter'); tok.push(m[1]); }
+  let i = 0; const R = d => deg ? d * Math.PI / 180 : d, D = r => deg ? r * 180 / Math.PI : r;
+  const fakt = n => { if (n < 0 || n !== Math.floor(n) || n > 170) throw new Error('n! için 0–170 tam sayı gerekir'); let r = 1; for (let k = 2; k <= n; k++) r *= k; return r; };
+  const F = { sin: x => Math.sin(R(x)), cos: x => Math.cos(R(x)), tan: x => Math.tan(R(x)), asin: x => D(Math.asin(x)), acos: x => D(Math.acos(x)), atan: x => D(Math.atan(x)), sinh: Math.sinh, cosh: Math.cosh, tanh: Math.tanh, ln: Math.log, log: Math.log10, log2: Math.log2, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, exp: Math.exp, fact: fakt, floor: Math.floor, ceil: Math.ceil, round: Math.round, ncr: (n, r) => { if (r < 0 || r > n) return 0; r = Math.min(r, n - r); let x = 1; for (let k = 1; k <= r; k++) x = x * (n - r + k) / k; return Math.round(x); }, npr: (n, r) => { let x = 1; for (let k = 0; k < r; k++) x *= (n - k); return x; }, mod: (a, b) => a % b, pow: Math.pow, min: Math.min, max: Math.max };
+  const peek = () => tok[i], al = () => tok[i++];
+  function ifade() { let v = terim(); while (peek() === '+' || peek() === '-') { const o = al(); const r = terim(); v = o === '+' ? v + r : v - r; } return v; }
+  function terim() { let v = birli(); for (;;) { const t = peek(); if (t === '*' || t === '/') { al(); const r = birli(); v = t === '*' ? v * r : v / r; } else if (t !== undefined && (/^[\d.a-z_]/.test(t) || t === '(')) { v *= birli(); } else break; } return v; }
+  function birli() { if (peek() === '-') { al(); return -birli(); } if (peek() === '+') { al(); return birli(); } return us(); }
+  function us() { let v = sonek(); if (peek() === '^') { al(); const e = birli(); v = Math.pow(v, e); } return v; }
+  function sonek() { let v = ana(); for (;;) { if (peek() === '!') { al(); v = fakt(v); } else if (peek() === '%') { al(); v = v / 100; } else break; } return v; }
+  function ana() {
+    const t = al(); if (t === undefined) throw new Error('İfade eksik');
+    if (t === '(') { const v = ifade(); if (peek() === ')') al(); return v; }
+    if (/^[\d.]/.test(t)) return parseFloat(t);
+    if (t === 'pi') return Math.PI; if (t === 'e') return Math.E; if (t === 'ans') return ans || 0;
+    if (F[t]) { let a = []; if (peek() === '(') { al(); if (peek() !== ')') { a.push(ifade()); while (peek() === ';') { al(); a.push(ifade()); } } if (peek() === ')') al(); } else a = [us()]; return F[t](...a); }
+    throw new Error('Bilinmeyen: ' + t);
+  }
+  const v = ifade(); if (i < tok.length) throw new Error('Beklenmeyen: ' + tok[i]); if (typeof v !== 'number' || Number.isNaN(v)) throw new Error('Tanımsız sonuç'); return v;
+}
+function spSayiYaz(v) { if (!isFinite(v)) return v > 0 ? '∞' : '−∞'; if (Math.abs(v) < 1e-12) v = 0; let s = Math.abs(v) >= 1e15 || (Math.abs(v) < 1e-6 && v !== 0) ? v.toExponential(8) : String(parseFloat(v.toPrecision(12))); return s.replace('.', ','); }
+// ---------- istatistik / dağılım hesapları ----------
+function spOzet(x) {
+  const n = x.length, a = x.slice().sort((p, q) => p - q), top = a.reduce((p, q) => p + q, 0), ort = top / n, ss = a.reduce((p, q) => p + (q - ort) ** 2, 0);
+  const pct = p => { const L = (n + 1) * p; if (L <= 1) return a[0]; if (L >= n) return a[n - 1]; const k = Math.floor(L); return a[k - 1] + (L - k) * (a[k] - a[k - 1]); };
+  const say = {}; a.forEach(v => say[v] = (say[v] || 0) + 1); const en = Math.max(...Object.values(say)); const mod = en === 1 ? 'yok' : Object.keys(say).filter(k => say[k] === en).join('; ');
+  const s2 = n > 1 ? ss / (n - 1) : NaN, m3 = a.reduce((p, q) => p + (q - ort) ** 3, 0) / n, sg = Math.sqrt(ss / n);
+  return [['n', n], ['Toplam (Σx)', top], ['Kareler toplamı (Σx²)', a.reduce((p, q) => p + q * q, 0)], ['Ortalama (x̄)', ort], ['Medyan', pct(.5)], ['Mod', mod], ['En küçük', a[0]], ['En büyük', a[n - 1]], ['Açıklık', a[n - 1] - a[0]],
+    ['Örneklem varyansı (s²)', s2], ['Örneklem std. sapma (s)', Math.sqrt(s2)], ['Anakütle varyansı (σ²)', ss / n], ['Anakütle std. sapma (σ)', sg], ['Standart hata (s/√n)', Math.sqrt(s2 / n)], ['Değişim katsayısı (%)', Math.sqrt(s2) / ort * 100],
+    ['Q₁', pct(.25)], ['Q₃', pct(.75)], ['IQR', pct(.75) - pct(.25)], ['Çarpıklık (moment)', sg ? m3 / sg ** 3 : NaN]];
+}
+const SP_DAG = {
+  normal: { ad: 'Normal N(μ, σ)', p: [['μ', 0], ['σ', 1]], surekli: true, pdf: (x, p) => Math.exp(-Math.pow((x - p[0]) / p[1], 2) / 2) / (p[1] * Math.sqrt(2 * Math.PI)), cdf: (x, p) => S.normCdf((x - p[0]) / p[1]), aralik: p => [p[0] - 12 * p[1], p[0] + 12 * p[1]] },
+  t: { ad: 'Student t(ν)', p: [['ν', 10]], surekli: true, pdf: (x, p) => Math.exp(S.lgamma((p[0] + 1) / 2) - S.lgamma(p[0] / 2)) / Math.sqrt(p[0] * Math.PI) * Math.pow(1 + x * x / p[0], -(p[0] + 1) / 2), cdf: (x, p) => { const q = .5 * S.ibeta(p[0] / (p[0] + x * x), p[0] / 2, .5); return x > 0 ? 1 - q : q; }, aralik: () => [-300, 300] },
+  chi: { ad: 'Ki-kare χ²(k)', p: [['k', 5]], surekli: true, pdf: (x, p) => x <= 0 ? 0 : Math.exp((p[0] / 2 - 1) * Math.log(x) - x / 2 - (p[0] / 2) * Math.log(2) - S.lgamma(p[0] / 2)), cdf: (x, p) => x <= 0 ? 0 : S.gammp(p[0] / 2, x / 2), aralik: p => [0, 50 + 20 * p[0]] },
+  f: { ad: 'F(ν₁, ν₂)', p: [['ν₁', 4], ['ν₂', 20]], surekli: true, pdf: (x, p) => { if (x <= 0) return 0; const a = p[0], b = p[1]; return Math.exp(.5 * (a * Math.log(a * x) + b * Math.log(b) - (a + b) * Math.log(a * x + b)) - Math.log(x) - (S.lgamma(a / 2) + S.lgamma(b / 2) - S.lgamma((a + b) / 2))); }, cdf: (x, p) => x <= 0 ? 0 : S.ibeta(p[0] * x / (p[0] * x + p[1]), p[0] / 2, p[1] / 2), aralik: () => [0, 1e3] },
+  binom: { ad: 'Binom(n, p)', p: [['n', 10], ['p', .5]], pdf: (k, p) => k < 0 || k > p[0] || k !== Math.floor(k) ? 0 : Math.exp(S.lgamma(p[0] + 1) - S.lgamma(k + 1) - S.lgamma(p[0] - k + 1) + (k ? k * Math.log(p[1]) : 0) + (p[0] - k ? (p[0] - k) * Math.log(1 - p[1]) : 0)) },
+  poisson: { ad: 'Poisson(λ)', p: [['λ', 3]], pdf: (k, p) => k < 0 || k !== Math.floor(k) ? 0 : Math.exp(-p[0] + k * Math.log(p[0]) - S.lgamma(k + 1)) }
+};
+function spDagHesap(d, p, x) {
+  const D = SP_DAG[d], out = []; if (D.surekli) { out.push(['f(x) yoğunluk', D.pdf(x, p)], ['P(X ≤ x)', D.cdf(x, p)], ['P(X ≥ x)', 1 - D.cdf(x, p)]); }
+  else { let c = 0; for (let k = 0; k <= Math.floor(x); k++) c += D.pdf(k, p); const pk = D.pdf(Math.floor(x), p); out.push(['P(X = x)', D.pdf(x, p)], ['P(X ≤ x)', Math.min(1, c)], ['P(X < x)', Math.max(0, c - pk)], ['P(X ≥ x)', Math.max(0, 1 - c + pk)], ['P(X > x)', Math.max(0, 1 - c)]); }
+  return out;
+}
+function spKantil(d, p, pr) { const D = SP_DAG[d]; if (d === 'normal') return p[0] + p[1] * S.normInv(pr); let [lo, hi] = D.aralik(p); for (let i = 0; i < 200; i++) { const m = (lo + hi) / 2; if (D.cdf(m, p) < pr) lo = m; else hi = m; } return (lo + hi) / 2; }
+// ---------- YouTube ----------
+function spYtId(u) { u = String(u || '').trim(); const m = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/|v\/))([A-Za-z0-9_-]{11})/); const l = u.match(/[?&]list=([A-Za-z0-9_-]+)/); return m ? { v: m[1], l: l ? l[1] : '' } : (l && /youtube\.com/.test(u) ? { v: '', l: l[1] } : null); }
+function spVideoEl(v) { // kaydedilmiş video için oynatıcı
+  if (v.tur === 'yt') { const src = v.v ? 'https://www.youtube-nocookie.com/embed/' + v.v + '?rel=0' + (v.l ? '&list=' + v.l : '') : 'https://www.youtube-nocookie.com/embed/videoseries?list=' + v.l; return el('iframe', { class: 'spYt', src, allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture', allowfullscreen: '', referrerpolicy: 'strict-origin-when-cross-origin' }); }
+  return el('video', { class: 'spYt', src: v.url, controls: '' });
+}
+function spYtAra(q) { window.open('https://www.youtube.com/results?search_query=' + encodeURIComponent(q), '_blank', 'noopener'); }
+// ---------- ana pencere ----------
+const SP_AI_MOD = { coz: 'Soruyu adım adım çöz ve doğru şıkkı gerekçelendir.', neden: 'Doğru şıkkın neden doğru, diğerlerinin neden yanlış olduğunu açıkla.', konu: 'Bu sorunun dayandığı konuyu sade bir dille, bir örnekle anlat.', benzer: 'Aynı konudan, aynı zorlukta 3 benzer çoktan seçmeli soru üret; cevap anahtarını sonda ver.', formul: 'Bu soruda kullanılan formülleri ve sınavda dikkat edilecek püf noktalarını listele.' };
+function soruPencere(kaynak, liste, opt) {
+  if (!liste.length) return; opt = opt || {}; const L = liste.slice(), n = L.length; let i = opt.basla || 0; const cevap = new Array(n).fill(null), baslangic = Date.now(); let zoom = 1, tam = false, bitti = false; const inkler = L.map(() => ({ strokes: [] }));
+  const kok = el('div', { class: 'spKok' }), pencere = el('div', { class: 'spPen' }); kok.append(pencere); document.body.append(kok);
+  const panels = {}; let zt = 5;
+  const sayac = el('b', { class: 'spSure' }, '00:00'), say = el('span', { class: 'spSay' }), skor = el('span', { class: 'spSkor' });
+  const zamanlayici = setInterval(() => { const s = Math.floor((Date.now() - baslangic) / 1000); sayac.textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }, 1000);
+  function kapat() { clearInterval(zamanlayici); document.removeEventListener('keydown', tus, true); if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); kok.remove(); chip.remove(); }
+  const ust = el('div', { class: 'spUst' }), govde = el('div', { class: 'spGovde' }), alt = el('div', { class: 'spAlt' });
+  const chip = el('button', { class: 'spChip hide', onclick: () => { kok.classList.remove('kucuk'); chip.classList.add('hide'); } }, '📝 Soru penceresi');
+  document.body.append(chip);
+  const dBtn = (t, ad, f, cls) => el('button', { class: 'spTb ' + (cls || ''), title: ad, onclick: f }, t);
+  const ink = new Cizim(el('canvas', { class: 'spInkCv' }), { strokes: [], degisti: () => { const b = araB.pen; if (b) b.classList.toggle('nokta', inkler[i].strokes.length > 0); } });
+  const araB = {};
+  const baslikAd = el('div', { class: 'spBaslik' }, el('b', null, opt.baslik || 'Soru penceresi'), el('small', null, kaynak.ad || ''));
+  ust.append(baslikAd, say, el('span', { class: 'spAy' }), el('span', { class: 'spSureK', title: 'Geçen süre' }, '⏱ ', sayac), skor, el('span', { class: 'spYay' }),
+    dBtn('A−', 'Yazıyı küçült', () => { zoom = Math.max(.7, +(zoom - .1).toFixed(2)); zoomUygula(); }), dBtn('A+', 'Yazıyı büyüt', () => { zoom = Math.min(2.2, +(zoom + .1).toFixed(2)); zoomUygula(); }),
+    dBtn('⛶', 'Pencereyi büyüt / küçült (tam ekran)', () => { tam = !tam; pencere.classList.toggle('tam', tam); try { if (tam && kok.requestFullscreen) kok.requestFullscreen().catch(() => { }); else if (!tam && document.fullscreenElement) document.exitFullscreen().catch(() => { }); } catch (e) { } setTimeout(inkBoyut, 80); }),
+    dBtn('—', 'Pencereyi küçült (alt köşeye)', () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => { }); tam = false; pencere.classList.remove('tam'); kok.classList.add('kucuk'); chip.classList.remove('hide'); }), dBtn('×', 'Kapat (Esc)', cikis, 'kapat'));
+  function cikis() { if (bitti || confirm('Soru penceresi kapatılsın mı? Cevaplarınız kaybolur.')) kapat(); }
+  function zoomUygula() { pencere.style.setProperty('--spz', zoom); setTimeout(inkBoyut, 30); }
+  // araç çubuğu
+  const arac = el('div', { class: 'spArac' });
+  araB.pen = dBtn('✏️ Kalem', 'Soru üzerine kalemle yaz (P)', kalemTog); araB.calc = dBtn('🧮 Hesap', 'Hesap makineleri (C)', () => panelTog('calc')); araB.board = dBtn('🧾 Tahta', 'Beyaz tahta (B)', () => panelTog('board')); araB.ai = dBtn('🤖 AI\'ya sor', 'Yapay zekâya sor (I)', () => panelTog('ai')); araB.yt = dBtn('🔎 YouTube bul', 'YouTube\'da konu videosu ara (Y)', () => panelTog('yt')); araB.vid = dBtn('🎬 Videolar', 'Bu ünitenin video bağlantıları (V)', () => panelTog('vid')); araB.not = dBtn('📝 Not', 'Soruya kısa not al (N)', () => panelTog('not'));
+  arac.append(araB.pen, araB.calc, araB.board, araB.ai, araB.yt, araB.vid, araB.not);
+  const kalemCub = el('div', { class: 'spKalemCub hide' }); const kc = spKalemCubugu(ink, { sadece: true, guncelle: inkDurum }); kalemCub.append(kc, el('button', { class: 'spB bitti', onclick: kalemTog }, '✓ Bitti'));
+  function vidSay() { const k = (kaynak.videolar || []).length; araB.vid.innerHTML = '🎬 Videolar' + (k ? ' <span class="spRozet">' + k + '</span>' : ''); }
+  // soru alanı
+  const sarmal = el('div', { class: 'spSarmal' }), icerik = el('div', { class: 'spIcerik' }); sarmal.append(icerik, ink.cv); govde.append(kalemCub, sarmal);
+  ink.bagla(sarmal);
+  function inkDurum() { sarmal.style.touchAction = ink.aktif && !ink.sadeceKalem ? 'none' : ''; sarmal.classList.toggle('yaz', ink.aktif); }
+  function kalemTog() { ink.aktif = !ink.aktif; araB.pen.classList.toggle('on', ink.aktif); kalemCub.classList.toggle('hide', !ink.aktif); inkDurum(); inkBoyut(); }
+  function inkBoyut() { ink.boyut(sarmal.clientWidth, sarmal.scrollHeight || sarmal.clientHeight); }
+  if (window.ResizeObserver) new ResizeObserver(() => inkBoyut()).observe(icerik);
+  function skorGuncelle() { let d = 0, y = 0, b = 0; cevap.forEach(c => { if (c == null) return; if (c === -1) b++; else if (c.dogru) d++; else y++; }); skor.innerHTML = '<span class="d">✔ ' + d + '</span><span class="y">✘ ' + y + '</span><span class="b">○ ' + b + '</span>'; return [d, y, b]; }
+  // soruyu çiz
+  function goster() {
+    ink.strokes = inkler[i].strokes; ink.ciz(); const q = L[i], c = cevap[i]; icerik.innerHTML = ''; say.textContent = 'Soru ' + (i + 1) + ' / ' + n;
+    const dig = el('div', { class: 'spQMeta' }, kaynak.ad ? el('span', { class: 'spPill' }, kaynak.ad) : null, c == null ? null : el('span', { class: 'spPill ' + (c !== -1 && c.dogru ? 'iyi' : 'kotu') }, c === -1 ? 'Boş geçildi' : c.dogru ? 'Doğru' : 'Yanlış'));
+    icerik.append(dig, el('div', { class: 'spQ' }, q.s));
+    const ac = el('div', { class: 'spAc' });
+    if (q.o.length) {
+      const bt = q.o.map((mt, j) => el('button', { class: 'spSec', onclick: () => sec(j) }, el('span', { class: 'spH' }, HARF[j]), el('span', null, mt))); icerik.append(el('div', { class: 'spSecler' }, bt), ac);
+      if (c != null && c !== -1) bt.forEach((b, x) => { b.disabled = true; if (x === q.d) b.classList.add('dogru'); else if (x === c.j) b.classList.add('yanlis'); });
+      if (c != null) ac.append(...acikla(q, c));
+    } else { icerik.append(ac); if (c == null) ac.append(el('button', { class: 'dg ana', onclick: () => { ac.innerHTML = ''; ac.append(el('div', { class: 'spAcik' }, q.a || '(cevap girilmemiş)'), el('div', { class: 'satir' }, el('button', { class: 'dg ana', onclick: () => { cevap[i] = { j: -2, dogru: true }; ileri(); } }, 'Bildim'), el('button', { class: 'dg', onclick: () => { cevap[i] = { j: -2, dogru: false }; ileri(); } }, 'Bilemedim'))); } }, 'Cevabı göster')); else ac.append(el('div', { class: 'spAcik' }, q.a || '')); }
+    alt.querySelector('.spOnce').disabled = i === 0; alt.querySelector('.spSonra').textContent = i + 1 < n ? 'Sonraki ›' : 'Bitir ✓'; alt.querySelector('.spBos').style.display = c == null ? '' : 'none';
+    skorGuncelle(); vidSay(); notYukle(); sarmal.scrollTop = 0; govde.scrollTop = 0; setTimeout(inkBoyut, 30); aiGuncelle && aiGuncelle();
+  }
+  function acikla(q, c) { return [el('div', { class: 'spSonuc ' + (c === -1 ? 'bos' : c.dogru ? 'iyi' : 'kotu') }, c === -1 ? 'Boş geçtiniz. Doğru cevap: ' + HARF[q.d] + ') ' + q.o[q.d] : c.dogru ? 'Doğru!' : 'Yanlış. Doğru cevap: ' + HARF[q.d] + ') ' + q.o[q.d]), q.a ? el('div', { class: 'spAcik' }, q.a) : null, el('div', { class: 'satir' }, el('button', { class: 'dg', onclick: () => panelTog('ai', true, 'neden') }, '🤖 Yapay zekâya sor'), el('button', { class: 'dg', onclick: () => panelTog('yt', true) }, '🔎 Videoda ara'))]; }
+  function sec(j) { if (cevap[i] != null) return; const q = L[i]; cevap[i] = { j, dogru: j === q.d }; goster(); }
+  function ileri() { if (i + 1 < n) { i++; goster(); } else bitir(); }
+  function geri() { if (i > 0) { i--; goster(); } }
+  function bos() { if (cevap[i] == null) { cevap[i] = -1; goster(); } ileri(); }
+  alt.append(el('button', { class: 'dg spOnce', onclick: geri }, '‹ Önceki'), el('button', { class: 'dg spBos', onclick: bos }, 'Boş geç'), el('span', { class: 'spYay' }), el('button', { class: 'dg', onclick: () => bitir() }, 'Testi bitir'), el('button', { class: 'dg ana spSonra', onclick: () => ileri() }, 'Sonraki ›'));
+  // bitiş ekranı
+  function bitir() {
+    const [d, y, b] = skorGuncelle(), cevapsiz = n - d - y - b; bitti = true; clearInterval(zamanlayici); const yuzde = Math.round(100 * d / n), yan = []; L.forEach((q, k) => { const c = cevap[k]; if (c == null || c === -1 || !c.dogru) yan.push(k); });
+    icerik.innerHTML = ''; arac.classList.add('hide'); alt.classList.add('hide'); kalemCub.classList.add('hide'); ink.aktif = false; inkDurum(); ink.cv.style.display = 'none';
+    icerik.append(el('h2', { class: 'spBitisB' }, 'Sonuç: ' + d + ' / ' + n + ' doğru (%' + yuzde + ')'), el('p', null, yuzde >= 80 ? 'Çok iyi gidiyorsunuz.' : yuzde >= 50 ? 'Fena değil; yanlışlarınıza bir göz atın.' : 'Konuyu biraz daha tekrar edin.'),
+      el('div', { class: 'spOzet' }, el('span', { class: 'd' }, '✔ Doğru ' + d), el('span', { class: 'y' }, '✘ Yanlış ' + y), el('span', { class: 'b' }, '○ Boş ' + (b + cevapsiz)), el('span', null, '⏱ ' + sayac.textContent)),
+      yan.length ? el('div', null, el('h3', null, 'Yanlış / boş sorular'), el('ol', { class: 'spYanlis' }, yan.map(k => el('li', null, L[k].s, el('div', { class: 'spAcik' }, L[k].o.length ? 'Doğru: ' + HARF[L[k].d] + ') ' + L[k].o[L[k].d] : L[k].a || ''), L[k].o.length && L[k].a ? el('div', { class: 'soluk' }, L[k].a) : null)))) : null,
+      el('div', { class: 'satir' }, yan.length ? el('button', { class: 'dg ana', onclick: () => { kapat(); soruPencere(kaynak, yan.map(k => L[k]), { baslik: 'Yanlışları tekrar çöz' }); } }, 'Yanlışları tekrar çöz') : null, el('button', { class: 'dg', onclick: () => { kapat(); soruPencere(kaynak, L.slice().sort(() => Math.random() - .5), opt); } }, 'Baştan başla'), el('button', { class: 'dg', onclick: kapat }, 'Kapat')));
+  }
+  // ---------- yüzen paneller ----------
+  function panelAc(id, baslik, ic, o) {
+    o = o || {}; if (panels[id]) { panels[id].p.classList.remove('hide'); panels[id].p.style.zIndex = ++zt; return panels[id]; }
+    const p = el('div', { class: 'spPanel ' + (o.sinif || ''), style: 'z-index:' + (++zt) + ';left:' + (o.x || 90) + 'px;top:' + (o.y || 110) + 'px;width:' + (o.w || 360) + 'px;' + (o.h ? 'height:' + o.h + 'px' : '') });
+    const bas = el('div', { class: 'spPBas' }, el('b', null, baslik), el('span', { class: 'spYay' }), el('button', { class: 'spPB', title: 'Aşağı kıvır', onclick: () => p.classList.toggle('kiv') }, '–'), el('button', { class: 'spPB', title: 'Büyüt / geri al', onclick: () => p.classList.toggle('maks') }, '▢'), el('button', { class: 'spPB', title: 'Kapat', onclick: () => { p.classList.add('hide'); if (o.kapaninca) o.kapaninca(); sync(); } }, '×'));
+    const gv = el('div', { class: 'spPGov' }, ic); p.append(bas, gv); pencere.append(p);
+    let sx, sy, ox, oy, sur = false; bas.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; sur = true; sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = ++zt; bas.setPointerCapture(e.pointerId); });
+    bas.addEventListener('pointermove', e => { if (!sur) return; p.style.left = Math.max(0, ox + e.clientX - sx) + 'px'; p.style.top = Math.max(0, oy + e.clientY - sy) + 'px'; }); bas.addEventListener('pointerup', () => sur = false);
+    p.addEventListener('pointerdown', () => { p.style.zIndex = ++zt; }, true);
+    panels[id] = { p, gv, bas }; return panels[id];
+  }
+  const yap = { calc: panelHesap, board: panelTahta, ai: panelAI, yt: panelYT, vid: panelVid, not: panelNot };
+  function panelTog(id, ac, arg) { const var_ = panels[id]; if (var_ && !var_.p.classList.contains('hide') && !ac) { var_.p.classList.add('hide'); sync(); return; } if (!var_) yap[id](arg); else { var_.p.classList.remove('hide'); var_.p.style.zIndex = ++zt; if (arg && id === 'ai' && aiMod) aiMod(arg); } if (id === 'ai') aiGuncelle(); if (id === 'yt') ytGuncelle(); sync(); }
+  function sync() { for (const k in panels) if (araB[k === 'calc' ? 'calc' : k]) araB[k].classList.toggle('on', !panels[k].p.classList.contains('hide')); }
+  // ----- hesap makinesi -----
+  function panelHesap() {
+    const durum = { deg: true, ans: 0, gecmis: [] }; const gir = el('input', { class: 'spGir', type: 'text', placeholder: 'örn. 12,5*3 + sqrt(49)', inputmode: 'text', autocomplete: 'off', spellcheck: 'false' }), sonuc = el('div', { class: 'spHSon' }, '0'), gec = el('div', { class: 'spHGec' });
+    function hesap() { const s = gir.value.trim(); if (!s) return; try { const v = spHesapla(s, durum.deg, durum.ans); durum.ans = v; sonuc.textContent = spSayiYaz(v); sonuc.classList.remove('hata'); durum.gecmis.unshift([s, spSayiYaz(v)]); durum.gecmis = durum.gecmis.slice(0, 30); gecCiz(); } catch (e) { sonuc.textContent = e.message; sonuc.classList.add('hata'); } }
+    function gecCiz() { gec.innerHTML = ''; durum.gecmis.forEach(g => gec.append(el('div', { class: 'spHG', title: 'Tıkla: sonucu ifadeye ekle', onclick: () => { gir.value += g[1]; gir.focus(); } }, el('span', null, g[0]), el('b', null, '= ' + g[1])))); }
+    const ekle = t => { const a = gir.selectionStart == null ? gir.value.length : gir.selectionStart, b = gir.selectionEnd == null ? a : gir.selectionEnd; gir.value = gir.value.slice(0, a) + t + gir.value.slice(b); const k = a + t.length; gir.focus(); gir.setSelectionRange(k, k); };
+    gir.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); hesap(); } e.stopPropagation(); });
+    const T = [['DEG', 'deg'], ['(', '('], [')', ')'], ['⌫', 'sil'], ['C', 'tem'], ['sin', 'sin('], ['cos', 'cos('], ['tan', 'tan('], ['ln', 'ln('], ['log', 'log('], ['asin', 'asin('], ['acos', 'acos('], ['atan', 'atan('], ['√', 'sqrt('], ['x²', '^2'], ['xʸ', '^'], ['n!', '!'], ['|x|', 'abs('], ['π', 'π'], ['e', 'e'], ['7', '7'], ['8', '8'], ['9', '9'], ['÷', '/'], ['nCr', 'ncr('], ['4', '4'], ['5', '5'], ['6', '6'], ['×', '*'], ['nPr', 'npr('], ['1', '1'], ['2', '2'], ['3', '3'], ['−', '-'], ['Ans', 'ans'], ['0', '0'], [',', ','], ['%', '%'], ['+', '+'], ['=', '=']];
+    const tus = el('div', { class: 'spKeys' }, T.map(([g, k]) => { const b = el('button', { class: 'spKey' + (/^[\d,]$/.test(g) ? ' sy' : g === '=' ? ' es' : /^[÷×−+]$/.test(g) ? ' op' : ''), onclick: () => { if (k === 'deg') { durum.deg = !durum.deg; b.textContent = durum.deg ? 'DEG' : 'RAD'; } else if (k === 'sil') { const a = gir.selectionStart; if (a > 0) { gir.value = gir.value.slice(0, a - 1) + gir.value.slice(gir.selectionEnd); gir.setSelectionRange(a - 1, a - 1); } gir.focus(); } else if (k === 'tem') { gir.value = ''; sonuc.textContent = '0'; sonuc.classList.remove('hata'); gir.focus(); } else if (g === '=') hesap(); else ekle(k); } }, g); return b; }));
+    const bil = el('div', { class: 'spHSek' }, gir, sonuc, tus, el('div', { class: 'spHBas' }, 'Geçmiş', el('button', { class: 'spB', onclick: () => { durum.gecmis = []; gecCiz(); } }, 'Temizle')), gec, el('small', { class: 'soluk' }, 'Çok argümanlı işlevlerde ; kullanın: ncr(10;3). Ondalık için virgül veya nokta.'));
+    // istatistik
+    const ta = el('textarea', { class: 'spHTa', rows: 4, placeholder: 'Sayıları boşluk, satır sonu veya noktalı virgülle ayırarak yazın:\n2 4 4 6 9' }), tab = el('div', { class: 'spHTab' });
+    ta.addEventListener('keydown', e => e.stopPropagation());
+    const ist = el('div', { class: 'spHSek hide' }, ta, el('div', { class: 'satir' }, el('button', { class: 'dg ana', onclick: () => { const x = ta.value.split(/[\s;]+/).filter(Boolean).map(sayiOku).filter(v => !Number.isNaN(v)); tab.innerHTML = ''; if (!x.length) { tab.append(el('p', { class: 'soluk' }, 'Geçerli sayı bulunamadı.')); return; } tab.append(el('table', null, spOzet(x).map(r => el('tr', null, el('td', null, r[0]), el('td', { class: 'sayi' }, typeof r[1] === 'number' ? spSayiYaz(r[1]) : r[1]))))); } }, 'Hesapla'), el('button', { class: 'dg', onclick: () => { ta.value = ''; tab.innerHTML = ''; } }, 'Temizle')), tab);
+    // dağılım
+    const sel = el('select', { class: 'spHSel' }, Object.entries(SP_DAG).map(([k, v]) => el('option', { value: k }, v.ad))), par = el('div', { class: 'spHPar' }), xg = el('input', { type: 'text', value: '1', class: 'spGir sm' }), pg = el('input', { type: 'text', value: '0,95', class: 'spGir sm' }), dsn = el('div', { class: 'spHTab' }); let pgir = [];
+    function parCiz() { par.innerHTML = ''; pgir = SP_DAG[sel.value].p.map(p => { const i_ = el('input', { type: 'text', value: String(p[1]).replace('.', ','), class: 'spGir sm' }); i_.addEventListener('keydown', e => e.stopPropagation()); par.append(el('label', null, p[0], i_)); return i_; }); }
+    sel.onchange = parCiz; parCiz(); xg.addEventListener('keydown', e => e.stopPropagation()); pg.addEventListener('keydown', e => e.stopPropagation());
+    const sayiAl = v => { const r = sayiOku(v.value); if (Number.isNaN(r)) throw new Error('Geçersiz sayı: ' + v.value); return r; };
+    const dag = el('div', { class: 'spHSek hide' }, el('label', null, 'Dağılım ', sel), par, el('div', { class: 'satir' }, el('label', null, 'x ', xg), el('button', { class: 'dg ana', onclick: () => { try { const p = pgir.map(sayiAl), x = sayiAl(xg); dsn.innerHTML = ''; dsn.append(el('table', null, spDagHesap(sel.value, p, x).map(r => el('tr', null, el('td', null, r[0]), el('td', { class: 'sayi' }, r[1].toFixed(6).replace('.', ',')))))); } catch (e) { dsn.innerHTML = ''; dsn.append(el('p', { class: 'hata' }, e.message)); } } }, 'P(x) hesapla')),
+      SP_DAG[sel.value] && el('div', { class: 'satir kant' }, el('label', null, 'Olasılık p ', pg), el('button', { class: 'dg', title: 'Sürekli dağılımlarda P(X ≤ x) = p olan x', onclick: () => { try { if (!SP_DAG[sel.value].surekli) throw new Error('Kantil yalnız sürekli dağılımlar için.'); const p = pgir.map(sayiAl), pr = sayiAl(pg); if (!(pr > 0 && pr < 1)) throw new Error('p, 0 ile 1 arasında olmalı'); dsn.innerHTML = ''; dsn.append(el('table', null, el('tr', null, el('td', null, 'x (P(X ≤ x) = ' + spSayiYaz(pr) + ')'), el('td', { class: 'sayi' }, spKantil(sel.value, p, pr).toFixed(5).replace('.', ','))))); } catch (e) { dsn.innerHTML = ''; dsn.append(el('p', { class: 'hata' }, e.message)); } } }, 'Ters (kantil)')), dsn);
+    const sek = [['Bilimsel', bil], ['İstatistik', ist], ['Dağılımlar', dag]]; const sk = el('div', { class: 'spSek' }, sek.map(([a, b], k) => el('button', { class: k === 0 ? 'on' : '', onclick: e => { sek.forEach(([, y]) => y.classList.add('hide')); b.classList.remove('hide'); $$('button', sk).forEach(x => x.classList.remove('on')); e.target.classList.add('on'); } }, a)));
+    panelAc('calc', '🧮 Hesap makineleri', el('div', null, sk, bil, ist, dag), { w: 340, x: Math.max(10, pencere.clientWidth - 370), y: 120, sinif: 'spHesap' }); sync(); setTimeout(() => gir.focus(), 50);
+  }
+  // ----- beyaz tahta -----
+  function panelTahta() {
+    const cv = el('canvas', { class: 'spTahtaCv' }), tz = new Cizim(cv, {}); tz.aktif = true; tz.renk = '#111827'; const alan = el('div', { class: 'spTahtaAlan zem-bos' }, cv); tz.bagla(alan);
+    const kc = spKalemCubugu(tz), zemin = el('select', { class: 'spHSel', onchange: () => { alan.className = 'spTahtaAlan zem-' + zemin.value; } }, [['bos', 'Boş'], ['kare', 'Kareli'], ['cizgi', 'Çizgili'], ['koyu', 'Koyu']].map(([v, a]) => el('option', { value: v }, a)));
+    const kaydet = el('button', { class: 'spB', title: 'PNG olarak kaydet', onclick: () => { const t = document.createElement('canvas'); t.width = cv.width; t.height = cv.height; const c = t.getContext('2d'); c.fillStyle = zemin.value === 'koyu' ? '#1f2937' : '#fff'; c.fillRect(0, 0, t.width, t.height); c.drawImage(cv, 0, 0); const a = document.createElement('a'); a.download = 'tahta.png'; a.href = t.toDataURL('image/png'); a.click(); } }, '💾 PNG');
+    const bas = el('div', { class: 'spTahtaBas' }, kc, zemin, kaydet);
+    const p = panelAc('board', '🧾 Beyaz tahta', el('div', { class: 'spTahta' }, bas, alan), { w: Math.min(760, pencere.clientWidth - 40), h: Math.min(520, pencere.clientHeight - 150), x: 30, y: 120, sinif: 'spBoard' });
+    const bo = () => tz.boyut(alan.clientWidth, alan.clientHeight); if (window.ResizeObserver) new ResizeObserver(bo).observe(alan); setTimeout(bo, 60); sync();
+  }
+  // ----- yapay zekâ -----
+  let aiMod = null, aiGuncelle = null;
+  function panelAI(mod0) {
+    let mod = mod0 || 'coz'; const ta = el('textarea', { class: 'spAiTa', rows: 10, spellcheck: 'false' }); ta.addEventListener('keydown', e => e.stopPropagation());
+    const modB = Object.keys(SP_AI_MOD).map(k => el('button', { class: 'spChipB' + (k === mod ? ' on' : ''), title: SP_AI_MOD[k], onclick: () => aiMod(k) }, { coz: 'Adım adım çöz', neden: 'Neden doğru/yanlış', konu: 'Konuyu anlat', benzer: 'Benzer soru üret', formul: 'Formül ve püf noktası' }[k]));
+    function yaz() { const q = L[i], c = cevap[i]; const sec = q.o.map((m, j) => HARF[j] + ') ' + m).join('\n'); const bn = c == null ? 'Henüz cevaplamadım.' : c === -1 ? 'Boş geçtim.' : c.j >= 0 ? 'Benim cevabım: ' + HARF[c.j] + ')' + (c.dogru ? ' (doğru çıktı)' : ' (yanlış çıktı)') : '';
+      ta.value = 'Ben bir istatistik öğrencisiyim. Ders: ' + (opt.ders || 'İstatistik') + (kaynak.ad && kaynak.ad !== opt.ders ? ', konu: ' + kaynak.ad : '') + '.\n\nSoru:\n' + q.s + (sec ? '\n\n' + sec : '') + (q.o.length && cevap[i] != null && cevap[i] !== -1 ? '\n\nDoğru cevap: ' + HARF[q.d] + ')' : '') + '\n\n' + bn + '\n\nİstediğim: ' + SP_AI_MOD[mod] + ' Türkçe, sade ve kısa yaz; formülleri açıkça göster.'; }
+    aiMod = k => { mod = k; $$('.spChipB', panels.ai.gv).forEach((b, x) => b.classList.toggle('on', Object.keys(SP_AI_MOD)[x] === k)); yaz(); };
+    aiGuncelle = () => { if (panels.ai) yaz(); };
+    const kopya = () => { const t = ta.value; (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => tost('Soru metni kopyalandı'), () => { ta.select(); try { document.execCommand('copy'); tost('Kopyalandı'); } catch (e) { } }); };
+
+    const site = (ad, url, not) => el('button', { class: 'dg', onclick: () => { kopya(); window.open(url(encodeURIComponent(ta.value)), '_blank', 'noopener'); if (not) tost(not); } }, ad);
+    const k = el('div', { class: 'spAiK' }, el('p', { class: 'soluk' }, 'Metin düzenlenebilir. Bir siteyi açtığınızda metin panoya da kopyalanır; açılmazsa yapıştırmanız yeterli.'), el('div', { class: 'spChipS' }, modB), ta,
+      el('div', { class: 'satir' }, el('button', { class: 'dg ana', onclick: kopya }, '📋 Kopyala'), site('ChatGPT', q => 'https://chatgpt.com/?q=' + q), site('Claude', q => 'https://claude.ai/new?q=' + q), site('Gemini', q => 'https://gemini.google.com/app', 'Gemini açıldı; soruyu yapıştırın (Ctrl+V)'), site('Copilot', q => 'https://copilot.microsoft.com/?q=' + q), site('Perplexity', q => 'https://www.perplexity.ai/search?q=' + q)));
+    panelAc('ai', '🤖 Yapay zekâya sor', k, { w: 420, x: 60, y: 120, sinif: 'spAi' }); aiMod(mod); sync();
+  }
+  // ----- YouTube arama -----
+  let ytGuncelle = () => { };
+  function panelYT() {
+    const kutu = el('input', { class: 'spGir', type: 'text', placeholder: 'Aranacak ifade' }), oner = el('div', { class: 'spYtO' }); kutu.addEventListener('keydown', e => { if (e.key === 'Enter') spYtAra(kutu.value); e.stopPropagation(); });
+    const anahtar = q => { const t = String(q.s).replace(/[^\p{L}\p{N} ]+/gu, ' ').split(/\s+/).filter(w => w.length > 3 && !/^(aşağıdakilerden|hangisidir|hangisi|değildir|doğrudur|yanlıştır|ifade|durumda|için)$/i.test(w)); return t.slice(0, 5).join(' '); };
+    function ciz() { const q = L[i], d = (kaynak.ad || '').replace(/^\d+\.\s*/, ''), ders = opt.ders || ''; const Q = [[ders + ' ' + d + ' konu anlatımı', 'Konu anlatımı'], [ders + ' ' + d + ' çözümlü örnekler', 'Çözümlü örnekler'], [ders + ' ' + d + ' soru çözümü', 'Soru çözümü'], [d + ' ' + anahtar(q), 'Bu sorunun konusu'], [d + ' istatistik ders', 'Ders videosu']].filter(x => x[0].trim().length > 6); kutu.value = Q[0] ? Q[0][0].trim() : d; oner.innerHTML = ''; Q.forEach(([s, a]) => oner.append(el('button', { class: 'spYtQ', onclick: () => { kutu.value = s.trim(); spYtAra(s.trim()); } }, el('b', null, a), el('small', null, s.trim())))); }
+    ytGuncelle = ciz; ciz();
+    panelAc('yt', '🔎 YouTube’da video bul', el('div', { class: 'spAiK' }, el('p', { class: 'soluk' }, 'Arama YouTube’da yeni sekmede açılır. Beğendiğiniz videonun bağlantısını kopyalayıp “Videolar” bölümüne ekleyin; ünite için kalıcı kaydedilir.'), kutu, el('div', { class: 'satir' }, el('button', { class: 'dg ana', onclick: () => spYtAra(kutu.value) }, '▶ YouTube’da ara'), el('button', { class: 'dg', onclick: () => panelTog('vid', true) }, '🎬 Video ekle')), oner), { w: 380, x: 80, y: 130, sinif: 'spYtP' }); sync();
+  }
+  // ----- video bağlantıları -----
+  function panelVid() {
+    kaynak.videolar = kaynak.videolar || []; const lst = el('div', { class: 'spVL' }), oyn = el('div', { class: 'spVO' }), url = el('input', { class: 'spGir', type: 'text', placeholder: 'YouTube veya video (.mp4) bağlantısı' }), ad = el('input', { class: 'spGir', type: 'text', placeholder: 'Başlık (isteğe bağlı)' });
+    url.addEventListener('keydown', e => e.stopPropagation()); ad.addEventListener('keydown', e => e.stopPropagation());
+    function ciz() { lst.innerHTML = ''; if (!kaynak.videolar.length) lst.append(el('p', { class: 'soluk' }, 'Bu ünite için henüz video bağlantısı yok.')); kaynak.videolar.forEach((v, k) => lst.append(el('div', { class: 'spVI' }, el('button', { class: 'spVAd', title: 'Oynat', onclick: () => oyna(v) }, '▶ ', v.ad || v.url), v.tur === 'yt' ? el('a', { href: v.url, target: '_blank', rel: 'noopener', class: 'spB', title: 'YouTube’da aç' }, '↗') : null, el('button', { class: 'spB', title: 'Sil', onclick: () => { kaynak.videolar.splice(k, 1); fakKaydet(); ciz(); vidSay(); } }, '🗑')))); }
+    function oyna(v) { oyn.innerHTML = ''; oyn.append(spVideoEl(v), v.tur === 'yt' ? el('small', { class: 'soluk' }, 'Video oynamazsa “↗” ile YouTube’da açın.') : null); }
+    const ekle = () => { const u = url.value.trim(); if (!u) return tost('Bağlantı boş', true); const y = spYtId(u); let v; if (y) v = { tur: 'yt', v: y.v, l: y.l, url: u, ad: ad.value.trim() || 'YouTube videosu' }; else if (/^https?:\/\//i.test(u)) v = { tur: 'dosya', url: u, ad: ad.value.trim() || u.split('/').pop() }; else return tost('Geçerli bir bağlantı girin (https://…)', true); kaynak.videolar.push(v); fakKaydet(); url.value = ''; ad.value = ''; ciz(); vidSay(); oyna(v); };
+    panelAc('vid', '🎬 Ünite videoları', el('div', { class: 'spAiK' }, el('div', { class: 'spVEkle' }, url, ad, el('button', { class: 'dg ana', onclick: ekle }, '+ Bağlantı ekle')), lst, oyn), { w: 460, x: 120, y: 120, sinif: 'spVid' }); ciz(); if (kaynak.videolar[0] && !oyn.firstChild) oyna(kaynak.videolar[0]); sync();
+  }
+  // ----- not -----
+  let notYukle = () => { };
+  function panelNot() {
+    const ta = el('textarea', { class: 'spNotTa', rows: 8, placeholder: 'Bu soruya kısa not alın (oturum boyunca saklanır)…' }); ta.addEventListener('keydown', e => e.stopPropagation()); ta.oninput = () => { notlar[i] = ta.value; };
+    notYukle = () => { ta.value = notlar[i] || ''; };
+    panelAc('not', '📝 Soru notu', ta, { w: 320, x: 100, y: 140, sinif: 'spNot' }); notYukle(); sync();
+  }
+  const notlar = {};
+  pencere.append(ust, arac, govde, alt);
+  // klavye
+  function tus(e) {
+    if (!document.body.contains(kok)) return; const t = e.target; if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) { if (e.key === 'Escape') t.blur(); return; } if (e.ctrlKey || e.metaKey || e.altKey) return; if (bitti && e.key !== 'Escape') return;
+    const k = e.key.toLowerCase(); let y = true;
+    if (k === 'escape') { const acik = Object.values(panels).filter(p => !p.p.classList.contains('hide')).sort((a, b) => b.p.style.zIndex - a.p.style.zIndex)[0]; if (ink.aktif) kalemTog(); else if (acik) { acik.p.classList.add('hide'); sync(); } else cikis(); }
+    else if (/^[1-5]$/.test(k) && +k <= L[i].o.length) sec(+k - 1);
+    else if (k === 'enter' || k === 'arrowright') ileri(); else if (k === 'arrowleft') geri(); else if (k === 'p') kalemTog(); else if (k === 'c') panelTog('calc'); else if (k === 'b') panelTog('board'); else if (k === 'i') panelTog('ai'); else if (k === 'y') panelTog('yt'); else if (k === 'v') panelTog('vid'); else if (k === 'n') panelTog('not'); else if (k === '+' || k === '=') { zoom = Math.min(2.2, zoom + .1); zoomUygula(); } else if (k === '-') { zoom = Math.max(.7, zoom - .1); zoomUygula(); } else y = false;
+    if (y) { e.preventDefault(); e.stopPropagation(); }
+  }
+  document.addEventListener('keydown', tus, true);
+  kok.addEventListener('mousedown', e => { if (e.target === kok) { /* dışarı tıklama kapatmaz */ } });
+  pencere.append(el('div', { class: 'spKisa' }, el('span', null, '1–5 şık seç'), el('span', null, 'Enter devam'), el('span', null, 'P kalem'), el('span', null, 'C hesap'), el('span', null, 'B tahta'), el('span', null, 'I yapay zekâ'), el('span', null, 'Y YouTube'), el('span', null, 'V video'), el('span', null, '+/− yazı boyu')));
+  goster(); inkBoyut();
+  return { kapat };
+}
 
 </script>
 </body>
