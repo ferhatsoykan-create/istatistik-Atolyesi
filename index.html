@@ -281,6 +281,30 @@ table.duz th{background:#eaf0f5}
 #menu>button[data-fak=mat]{margin-left:0;border-left:0}
 .fkD.ekle{border-style:dashed;background:none;color:var(--vurgu2);justify-content:center}
 
+/* --- Sıkıştırılmış gezinme (ekranın ~%10'u) --- */
+.fkNav{position:sticky;top:0;z-index:5;background:#f4f7fa;border-bottom:1px solid var(--cizgi);box-shadow:0 1px 3px #0001}
+.fkR{display:flex;align-items:center;gap:8px;height:31px;padding:0 10px;min-width:0}
+.fkR+.fkR{border-top:1px solid var(--cizgi2)}
+.fkBas{font-size:13px;white-space:nowrap;color:var(--murekkep);padding-right:4px}
+.fkEt{font-size:11px;color:var(--soluk);white-space:nowrap;padding:0 2px}
+.fkKay{display:flex;align-items:center;gap:3px;flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;height:100%;scroll-behavior:smooth}
+.fkKay>*{flex:none}
+.fkKay::-webkit-scrollbar{height:4px}
+.fkNav .fkD{flex-direction:row;min-width:0;padding:2px 9px;font-size:12.5px;border-radius:13px;line-height:1.5;white-space:nowrap}
+.fkNav .fkS{border:1px solid var(--cizgi);border-radius:13px;background:#fff;padding:2px 10px;font-size:12.5px;margin:0;max-width:230px;line-height:1.5}
+.fkNav .fkS.aktif{background:var(--vurgu);border-color:var(--vurgu);color:#fff;font-weight:600;padding-bottom:2px;margin:0}
+.fkNav .fkS.ekle,.fkNav .fkU.ekle,.fkNav .fkD.ekle{background:none;border-style:dashed;color:var(--vurgu2)}
+.fkNav .fkU{padding:2px 10px;font-size:12px;line-height:1.5;border-radius:13px;max-width:230px}
+.fkNav .dg{padding:1px 8px;font-size:11.5px;height:22px}
+.fkYedek,.fkDersDg,.fkUDg{display:flex;gap:4px;margin:0;flex:none}
+.fkIpucu{font-size:12px;color:var(--soluk);white-space:nowrap}
+.fkR3 .fkBolum{display:flex;gap:2px;padding:0 0 0 8px;margin-left:4px;border:0;border-left:1px solid var(--cizgi);background:none;flex:none;height:100%;align-items:stretch}
+.fkR3 .fkBolum button{padding:0 10px;font-size:12.5px;border-bottom-width:2px;border-top:2px solid transparent}
+.fkR3 .fkBolum .rozet{margin-left:4px;padding:0 6px}
+.fkR3{background:#eef6f6}
+.fkGovde{min-height:0}
+@media (max-width:700px){.fkBas{display:none}.fkEt{display:none}.fkR{padding:0 6px}}
+
 </style>
 </head>
 <body>
@@ -2205,28 +2229,40 @@ function adSor(baslik, ilk, tamam, uzun) {
 // ---------- ana çizim ----------
 function fakCiz(mod) {
   if (typeof mod === 'string' && mod !== Fak.mod) fakModDegis(mod);
-  const MAT = Fak.mod === 'mat', k = $(MAT ? '#pMat' : '#pFak'); if (!k || !Fak.d) return; const D = Fak.d.donemler[Fak.dn], ders = fakDers(); if (ders) Fak.ders = ders.id; k.innerHTML = '';
+  const MAT = Fak.mod === 'mat', k = $(MAT ? '#pMat' : '#pFak'); if (!k || !Fak.d) return; const D = Fak.d.donemler[Fak.dn], ders = fakDers(); if (ders) Fak.ders = ders.id; const kayKonum = k.querySelector('.fkNav')?.dataset; k.innerHTML = '';
   const sin = MAT ? [MAT_KUME[D.sinif] || '', D.ad, ''] : (FAK_SINIF[D.sinif] || ['', '', '']);
-  const grup = []; for (let s = 0; s < 4; s++) { if (MAT && !MAT_KUME[s]) continue; const ds = Fak.d.donemler.map((d, i) => [d, i]).filter(x => x[0].sinif === s); if (ds.length) grup.push(el('div', { class: 'fkGrup' }, el('small', null, MAT ? MAT_KUME[s] : FAK_SINIF[s][0]), el('div', null, ds.map(([d, i]) => el('button', { class: 'fkD' + (i === Fak.dn ? ' aktif' : ''), onclick: () => { Fak.dn = i; Fak.ders = null; Fak.unite = null; Fak.ara = ''; fakCiz(); } }, el('b', null, d.ad), el('span', null, d.mevsim))), MAT ? el('button', { class: 'fkD ekle', onclick: () => adSor('Yeni grup adı', '', v => { Fak.d.donemler.push({ ad: v, mevsim: '', sinif: D.sinif, dersler: [] }); Fak.dn = Fak.d.donemler.length - 1; Fak.ders = null; Fak.unite = null; fakKaydet(); fakCiz(); }) }, el('b', null, '+ Grup'), el('span', null, '')) : null))); }
-  k.append(el('div', { class: 'fkUst' }, el('div', { class: 'fkBaslik' }, el('h2', null, MAT ? 'Matematik Enstitüsü' : 'İstatistik Fakültesi'), el('span', null, 'Her ders için konu dosyaları (PPT/PDF), soru bankası ve not defteri')), el('div', { class: 'fkYedek' }, el('button', { class: 'dg', title: 'Tüm fakülte verisini tek dosyada indirir', onclick: fakYedekAl }, 'Yedekle'), el('button', { class: 'dg', title: 'Daha önce aldığınız yedeği geri yükler', onclick: fakYedekYukle }, 'Yedekten yükle'))),
-    el('div', { class: 'fkDonemler' }, grup), el('div', { class: 'fkSinif' }, el('b', null, MAT ? (MAT_KUME[D.sinif] || '') + ' · ' + D.ad : sin[0] + ' · ' + sin[1] + ' · ' + D.ad + ' (' + D.mevsim + ')'), MAT ? '' : ' — ' + sin[2]));
-  const sek = el('div', { class: 'fkDersler' }, D.dersler.map(x => el('button', { class: 'fkS' + (ders && x.id === ders.id ? ' aktif' : ''), title: x.ozet, onclick: () => { Fak.ders = x.id; Fak.unite = null; Fak.ara = ''; fakCiz(); } }, x.ad)), el('button', { class: 'fkS ekle', onclick: () => adSor('Yeni ders adı', '', v => { const d = yeniDers(v, ''); D.dersler.push(d); Fak.ders = d.id; Fak.unite = null; fakKaydet(); fakCiz(); }) }, '+ Ders ekle'));
-  k.append(sek);
-  if (!ders) { k.append(el('div', { class: 'bosDurum' }, el('h2', null, 'Bu dönemde ders yok'), el('p', null, 'Yukarıdan “+ Ders ekle” ile ders ekleyebilirsiniz.'))); return; }
-  k.append(el('div', { class: 'fkDersBas' }, el('div', null, el('h3', null, ders.ad), el('p', null, ders.ozet || 'Ders içeriği özeti eklemek için “Düzenle”ye basın.')), el('div', { class: 'fkDersDg' },
-    el('button', { class: 'dg', onclick: () => dersDuzenle(D, ders) }, 'Düzenle'),
-    el('button', { class: 'dg tehlike', onclick: () => onayla('“' + ders.ad + '” dersi; konuları, dosyaları, soruları ve notlarıyla birlikte silinsin mi? Bu işlem geri alınamaz.', 'Dersi sil', async () => { if (fakKullanim(ders) <= 1) for (const h of fakHedefler(ders)) for (const kn of h.konular || []) for (const f of kn.dosyalar || []) if (!f.gomulu) await Depo.sil('fak:f:' + f.id); D.dersler.splice(D.dersler.indexOf(ders), 1); Fak.ders = null; fakKaydet(); fakCiz(); }) }, 'Sil'))));
+  // 1. satır: başlık · dönem/grup · yedek
+  const r1 = el('div', { class: 'fkR fkR1' }, el('b', { class: 'fkBas', title: 'Her ders için konu dosyaları (PPT/PDF), soru bankası ve not defteri' }, MAT ? 'Matematik Enstitüsü' : 'İstatistik Fakültesi'));
+  const sc1 = el('div', { class: 'fkKay' }); r1.append(sc1);
+  for (let sn = 0; sn < 4; sn++) { if (MAT && !MAT_KUME[sn]) continue; const ds = Fak.d.donemler.map((d, i) => [d, i]).filter(x => x[0].sinif === sn); if (!ds.length) continue;
+    sc1.append(el('span', { class: 'fkEt', title: MAT ? MAT_KUME[sn] : FAK_SINIF[sn][1] + ' — ' + FAK_SINIF[sn][2] }, MAT ? MAT_KUME[sn].split(' · ')[0] : FAK_SINIF[sn][0]));
+    ds.forEach(([d, i]) => sc1.append(el('button', { class: 'fkD' + (i === Fak.dn ? ' aktif' : ''), title: (MAT ? MAT_KUME[sn] + ' · ' + d.ad : FAK_SINIF[sn][1] + ' · ' + d.ad + ' (' + d.mevsim + ')'), onclick: () => { Fak.dn = i; Fak.ders = null; Fak.unite = null; Fak.ara = ''; fakCiz(); } }, MAT ? d.ad : d.ad.replace('. Dönem', '.D') + ' ' + d.mevsim.slice(0, 3)))); }
+  if (MAT) sc1.append(el('button', { class: 'fkD ekle', onclick: () => adSor('Yeni grup adı', '', v => { Fak.d.donemler.push({ ad: v, mevsim: '', sinif: D.sinif, dersler: [] }); Fak.dn = Fak.d.donemler.length - 1; Fak.ders = null; Fak.unite = null; fakKaydet(); fakCiz(); }) }, '+ Grup'));
+  r1.append(el('div', { class: 'fkYedek' }, el('button', { class: 'dg', title: 'Tüm verinizi tek dosyada indirir (yedek)', onclick: fakYedekAl }, 'Yedekle'), el('button', { class: 'dg', title: 'Daha önce aldığınız yedeği geri yükler', onclick: fakYedekYukle }, 'Yükle')));
+  // 2. satır: dersler
+  const sc2 = el('div', { class: 'fkKay' }, D.dersler.map(x => el('button', { class: 'fkS' + (ders && x.id === ders.id ? ' aktif' : ''), title: x.ad + (x.ozet ? ' — ' + x.ozet : ''), onclick: () => { Fak.ders = x.id; Fak.unite = null; Fak.ara = ''; fakCiz(); } }, x.ad)),
+    el('button', { class: 'fkS ekle', onclick: () => adSor('Yeni ders adı', '', v => { const d = yeniDers(v, ''); D.dersler.push(d); Fak.ders = d.id; Fak.unite = null; fakKaydet(); fakCiz(); }) }, '+ Ders'));
+  const r2 = el('div', { class: 'fkR fkR2' }, el('span', { class: 'fkEt' }, 'Ders'), sc2);
+  const nav = el('div', { class: 'fkNav' }, r1, r2); k.append(nav);
+  const sonra = () => { k.querySelectorAll('.fkKay').forEach(c => { const a = c.querySelector('.aktif'); if (a) c.scrollLeft = Math.max(0, a.offsetLeft - c.clientWidth / 2 + a.offsetWidth / 2); }); };
+  if (!ders) { k.append(el('div', { class: 'bosDurum' }, el('h2', null, 'Bu grupta ders yok'), el('p', null, 'Yukarıdan “+ Ders” ile ders ekleyebilirsiniz.'))); sonra(); return; }
+  r2.append(el('div', { class: 'fkDersDg' },
+    el('button', { class: 'dg', title: ders.ozet || 'Ders adı ve özetini düzenle', onclick: () => dersDuzenle(D, ders) }, 'Düzenle'),
+    el('button', { class: 'dg tehlike', onclick: () => onayla('“' + ders.ad + '” dersi; konuları, dosyaları, soruları ve notlarıyla birlikte silinsin mi? Bu işlem geri alınamaz.', 'Dersi sil', async () => { if (fakKullanim(ders) <= 1) for (const h of fakHedefler(ders)) for (const kn of h.konular || []) for (const f of kn.dosyalar || []) if (!f.gomulu) await Depo.sil('fak:f:' + f.id); D.dersler.splice(D.dersler.indexOf(ders), 1); Fak.ders = null; fakKaydet(); fakCiz(); }) }, 'Sil')));
+  // 3. satır: üniteler · bölümler
   const uns = ders.uniteler || (ders.uniteler = []); let h = ders;
+  const r3 = el('div', { class: 'fkR fkR3' }, el('span', { class: 'fkEt' }, 'Ünite'));
   if (uns.length) {
     const un = uns.find(x => x.id === Fak.unite) || uns[0]; Fak.unite = un.id; h = un;
-    k.append(el('div', { class: 'fkUniteler' }, el('small', null, 'Üniteler'), el('div', { class: 'fkUList' }, uns.map(x => el('button', { class: 'fkU' + (x === un ? ' aktif' : ''), title: x.ad, onclick: () => { Fak.unite = x.id; Fak.ara = ''; fakCiz(); } }, x.ad)), el('button', { class: 'fkU ekle', onclick: () => uniteEkle(ders) }, '+ Ünite')),
-      el('div', { class: 'fkUDg' }, el('button', { class: 'dg', onclick: () => adSor('Ünite adı', un.ad, v => { un.ad = v; fakKaydet(); fakCiz(); }) }, 'Adını değiştir'), el('button', { class: 'dg tehlike', onclick: () => onayla('“' + un.ad + '” ünitesi; dosyaları, soruları ve notuyla birlikte silinsin mi?', 'Üniteyi sil', async () => { for (const kn of un.konular || []) for (const f of kn.dosyalar || []) if (!f.gomulu) await Depo.sil('fak:f:' + f.id); uns.splice(uns.indexOf(un), 1); Fak.unite = null; fakKaydet(); fakCiz(); }) }, 'Sil'))));
-  } else k.append(el('div', { class: 'fkUniteler bos' }, el('small', null, 'Bu dersi ünitelere ayırabilirsiniz; her ünitenin kendi konu dosyaları, soru bankası ve notu olur.'), el('button', { class: 'fkU ekle', onclick: () => uniteEkle(ders) }, '+ Ünite ekle')));
-  const bol = [['konu', 'Konular · PPT / PDF', h.konular.reduce((n, x) => n + (x.dosyalar || []).length, 0)], ['soru', 'Soru bankası', h.sorular.length], ['not', 'Not defteri', h.not ? '●' : 0]];
-  k.append(el('div', { class: 'fkBolum' }, bol.map(b => el('button', { class: Fak.bolum === b[0] ? 'aktif' : '', onclick: () => { Fak.bolum = b[0]; fakCiz(); } }, b[1], b[2] ? el('span', { class: 'rozet' }, b[2]) : null))));
+    r3.append(el('div', { class: 'fkKay' }, uns.map(x => el('button', { class: 'fkU' + (x === un ? ' aktif' : ''), title: x.ad, onclick: () => { Fak.unite = x.id; Fak.ara = ''; fakCiz(); } }, x.ad)), el('button', { class: 'fkU ekle', onclick: () => uniteEkle(ders) }, '+ Ünite')),
+      el('div', { class: 'fkUDg' }, el('button', { class: 'dg', title: 'Seçili ünitenin adını değiştir', onclick: () => adSor('Ünite adı', un.ad, v => { un.ad = v; fakKaydet(); fakCiz(); }) }, 'Ad'), el('button', { class: 'dg tehlike', title: 'Seçili üniteyi sil', onclick: () => onayla('“' + un.ad + '” ünitesi; dosyaları, soruları ve notuyla birlikte silinsin mi?', 'Üniteyi sil', async () => { for (const kn of un.konular || []) for (const f of kn.dosyalar || []) if (!f.gomulu) await Depo.sil('fak:f:' + f.id); uns.splice(uns.indexOf(un), 1); Fak.unite = null; fakKaydet(); fakCiz(); }) }, 'Sil')));
+  } else r3.append(el('div', { class: 'fkKay fkBosU' }, el('span', { class: 'fkIpucu' }, 'Dersi ünitelere ayırabilirsiniz'), el('button', { class: 'fkU ekle', onclick: () => uniteEkle(ders) }, '+ Ünite ekle')));
+  const bol = [['konu', 'Konular', h.konular.reduce((n, x) => n + (x.dosyalar || []).length, 0)], ['soru', 'Sorular', h.sorular.length], ['not', 'Not', h.not ? '●' : 0]];
+  r3.append(el('div', { class: 'fkBolum' }, bol.map(b => el('button', { class: Fak.bolum === b[0] ? 'aktif' : '', title: { konu: 'Konular · PPT / PDF', soru: 'Soru bankası', not: 'Not defteri' }[b[0]], onclick: () => { Fak.bolum = b[0]; fakCiz(); } }, b[1], b[2] ? el('span', { class: 'rozet' }, b[2]) : null))));
+  nav.append(r3);
   const g = el('div', { class: 'fkGovde' }); k.append(g);
   if (Fak.bolum === 'konu') konuCiz(g, h); else if (Fak.bolum === 'soru') soruCiz(g, h); else notCiz(g, h);
-  if (typeof rehberCiz === 'function') rehberCiz();
+  sonra(); if (typeof rehberCiz === 'function') rehberCiz();
 }
 function uniteEkle(ders) {
   adSor('Yeni ünite adı', '', v => {
